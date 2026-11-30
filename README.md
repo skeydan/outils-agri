@@ -13,11 +13,11 @@ Planned address: <https://agri.divergences.xyz> (GitHub Pages).
 
 A tab bar at the top with four tabs:
 
-- **Outils et machines** (`#outils`): a glossary of **20 tools and machines**
-  (22 cards, because the grelinette and the bêche each belong to two
+- **Outils et machines** (`#outils`): a glossary of **22 tools and machines**
+  (24 cards, because the grelinette and the bêche each belong to two
   categories), grouped into four categories:
-  - **Travail du sol** (6): sous-soleuse, décompacteur, fissurateur,
-    grelinette, rotavator, bêche.
+  - **Travail du sol** (8): sous-soleuse, décompacteur, fissurateur,
+    grelinette, rotavator, déchaumeur, rotative, bêche.
   - **Broyage et fauche** (3): broyeur de végétaux, gyrobroyeur, tronçonneuse.
   - **Outils à main** (8): grelinette, râteau (Harke/Rechen), tournevis,
     bêche, scie à onglet, équerre, visseuse, griffe (Handgrubber).
@@ -28,8 +28,8 @@ A tab bar at the top with four tabs:
   shorter English version), the three terms **FR / DE / EN**, and its source.
   A `?` marks a German or English equivalent that still needs checking; the
   list is in the report of the build and in the data file.
-- **Techniques** (`#techniques`): 8 techniques — sous-solage, labour, travail
-  du sol, composter, faux semis, engrais verts, broyat, irrigation
+- **Techniques** (`#techniques`): 9 techniques — sous-solage, labour, travail
+  du sol, déchaumage, composter, faux semis, engrais verts, broyat, irrigation
   goutte-à-goutte — each with its own sketch, explanation and three terms.
 - **Engrais verts** (`#engraisverts`): 12 green manures and service plants —
   phacélie, vesce commune, vesce velue, consoude, tournesol, topinambour,
@@ -169,7 +169,7 @@ site/
   assets/ui.js            small DOM helpers
   css/agri.css            cards, term tables, sketches, SVG colours
   data/glossary.js        the tools and 4 categories
-  data/techniques.js      the 8 techniques
+  data/techniques.js      the 9 techniques
   data/engraisverts.js    the 12 green manures, services and source order
   data/sketches.js        the 12 large sketches (titles, legends, texts)
   data/sources.js         every source, by id
@@ -224,6 +224,8 @@ German and English equivalents marked with `?`:
   in a German agricultural source; `Grabgabel` is given as an alternative).
 - **Gyrobroyeur** — DE `Schlegelmäher` (usual trade name; the German Wikipedia
   page does not exist under that title).
+- **Déchaumeur** — DE `Grubber` (the general word for a cultivator; the
+  stubble-specific work is `Stoppelbearbeitung`; check it against the machine).
 - **Faux semis** — DE `Falsches Saatbett` (descriptive translation; check
   regional usage).
 

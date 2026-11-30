@@ -126,6 +126,26 @@ export const SOURCES = {
     url: 'https://fr.wikipedia.org/wiki/Rouleau_agricole',
     note: 'Rouleau : cylindre lisse ou à anneaux pour rappuyer le sol ; l’opération s’appelle le roulage (de. Walzen).',
   },
+  'wiki-dechaumage': {
+    title: 'Wikipédia (fr), « Déchaumage »',
+    url: 'https://fr.wikipedia.org/wiki/D%C3%A9chaumage',
+    note: 'Travail superficiel après récolte : mélange des chaumes et résidus, levée des adventices, profondeur au-delà de 5 à 7 cm qui dessèche le sol, deux passages superficiels enfouissent mieux les pailles qu’un passage profond.',
+  },
+  'wiki-grubber': {
+    title: 'Wikipédia (de), « Grubber »',
+    url: 'https://de.wikipedia.org/wiki/Grubber',
+    note: 'Grubber : outil de travail du sol sans retournement, qui ameublit, émiette et mélange les résidus ; travail des chaumes (Stoppelbearbeitung) et préparation du lit de semence.',
+  },
+  'wiki-herse-rotative': {
+    title: 'Wikipédia (fr), « Herse rotative »',
+    url: 'https://fr.wikipedia.org/wiki/Herse_rotative',
+    note: 'Dents sur des rotors à axe vertical entraînés par la prise de force ; rouleau de profondeur vers 5 à 10 cm, vitesse de 3 à 7 km/h, association possible avec un semoir.',
+  },
+  'wiki-kreiselegge': {
+    title: 'Wikipédia (de), « Egge (Landtechnik) » (Kreiselegge)',
+    url: 'https://de.wikipedia.org/wiki/Kreiselegge',
+    note: 'Kreiselegge : herse entraînée par la prise de force, à rotors verticaux portant des dents, avec rouleau de contrôle de profondeur ; terme allemand de la herse rotative.',
+  },
   'wiki-tournevis': {
     title: 'Wikipédia (fr), « Tournevis »',
     url: 'https://fr.wikipedia.org/wiki/Tournevis',

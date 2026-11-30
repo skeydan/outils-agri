@@ -313,6 +313,39 @@ export const ENTRIES = [
     },
     sources: ['wiki-rouleau'],
   },
+  {
+    id: 'dechaumeur',
+    term: { fr: 'Déchaumeur', de: 'Grubber', en: 'Stubble cultivator' },
+    alt: { fr: 'déchaumeuse' },
+    unsure: ['de'],
+    categories: ['sol'],
+    drawing: 'dechaumeur',
+    body: {
+      fr: 'Outil de travail superficiel, à dents ou à disques, passé juste après la récolte pour casser et mélanger les chaumes et les résidus à la couche superficielle du sol. Il favorise la décomposition des pailles et fait lever les graines d’adventices, que l’on détruit ensuite. Trop profond (au-delà de 5 à 7 cm), il dessèche le sol ; deux passages superficiels enfouissent mieux les pailles qu’un seul passage profond.',
+      en: 'A shallow-working implement, with tines or discs, used just after harvest to break up and mix stubble and residues into the topsoil. It helps the straw decompose and brings weed seeds up to germinate, to be destroyed by a later pass. Worked too deep (beyond 5–7 cm), it dries the soil; two shallow passes bury straw better than one deep one.',
+    },
+    note: {
+      fr: 'Le nom allemand Grubber désigne le cultivateur en général ; pour le travail des chaumes, l’allemand parle de Stoppelbearbeitung.',
+      en: 'The German name Grubber is the general word for a cultivator; for stubble work, German says Stoppelbearbeitung.',
+    },
+    sources: ['wiki-dechaumage', 'wiki-grubber'],
+  },
+  {
+    id: 'rotative',
+    term: { fr: 'Rotative', de: 'Kreiselegge', en: 'Rotary harrow' },
+    alt: { fr: 'herse rotative' },
+    categories: ['sol'],
+    drawing: 'rotative',
+    body: {
+      fr: 'Herse animée par la prise de force, dont les dents sont montées sur des rotors à axe vertical. Les rotors émiettent les mottes et mélangent la terre et la matière organique pour préparer un lit de semence fin. Un rouleau règle la profondeur, de 5 à 10 cm environ. Elle travaille lentement (3 à 7 km/h) et peut être attelée à un semoir pour semer en un seul passage.',
+      en: 'A harrow driven by the power take-off, with teeth mounted on vertical-axis rotors. The rotors crumble clods and mix soil and organic matter to prepare a fine seedbed. A roller sets the depth, about 5–10 cm. It works slowly (3–7 km/h) and can be combined with a seed drill to sow in one pass.',
+    },
+    note: {
+      fr: 'À ne pas confondre avec le rotavator (fraise rotative), à lames tournant autour d’un axe horizontal.',
+      en: 'Not to be confused with the rotary tiller (rotavator), whose blades turn about a horizontal axis.',
+    },
+    sources: ['wiki-herse-rotative', 'wiki-kreiselegge'],
+  },
 ];
 
 // Source ids used by this tab, in the order they are numbered at the bottom.
@@ -349,4 +382,8 @@ export const SOURCE_ORDER = [
   'wiki-herse',
   'wiki-steinsammler',
   'wiki-rouleau',
+  'wiki-dechaumage',
+  'wiki-grubber',
+  'wiki-herse-rotative',
+  'wiki-kreiselegge',
 ];

@@ -390,4 +390,43 @@ export const TOOL_DRAWINGS = {
     <path d="M0 98 h160" class="s2 dash" stroke-dasharray="3 3"/>
     <text x="80" y="116" class="lbl-s" text-anchor="middle">cylindre · rappuie le sol</text>
   </svg>`,
+
+  dechaumeur: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="84" width="160" height="36" class="soil"/>
+    <rect x="0" y="84" width="160" height="6" class="soil-d"/>
+    <g class="s">
+      <path d="M20 56 h118 v9 h-118 z" class="metal"/>
+      <path d="M38 56 v-14 h24 v14" class="s2"/>
+      <path d="M56 65 v16"/><path d="M80 65 v20"/><path d="M104 65 v16"/>
+      <circle cx="138" cy="74" r="10" class="metal"/><circle cx="138" cy="74" r="4" class="metal-d"/>
+    </g>
+    <g class="s2 metal">
+      <path d="M48 81 l8 0 l-4 8 z"/><path d="M72 85 l8 0 l-4 8 z"/><path d="M96 81 l8 0 l-4 8 z"/>
+    </g>
+    <g class="leaf">
+      <path d="M24 92 q8 -8 16 -2"/><path d="M32 98 q8 -8 16 -2"/><path d="M112 92 q8 -8 16 -2"/>
+    </g>
+    <path d="M0 92 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">dents · chaumes mélangés en surface</text>
+  </svg>`,
+
+  rotative: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="86" width="160" height="34" class="soil"/>
+    <rect x="0" y="86" width="160" height="5" class="soil-d"/>
+    <g class="s">
+      <path d="M20 54 h120 v10 h-120 z" class="metal"/>
+      <path d="M52 54 v-12 h28 v12" class="s2"/>
+      <path d="M104 54 l10 -12 h8" class="s2"/>
+      <path d="M40 64 v20"/><path d="M66 64 v24"/><path d="M92 64 v24"/><path d="M118 64 v20"/>
+      <circle cx="134" cy="80" r="10" class="metal"/><circle cx="134" cy="80" r="4" class="metal-d"/>
+    </g>
+    <g class="s2 metal">
+      <path d="M40 84 l-7 8"/><path d="M40 84 l7 8"/>
+      <path d="M66 88 l-7 8"/><path d="M66 88 l7 8"/>
+      <path d="M92 88 l-7 8"/><path d="M92 88 l7 8"/>
+      <path d="M118 84 l-7 8"/><path d="M118 84 l7 8"/>
+    </g>
+    <path d="M0 94 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">rotors verticaux · dents · rouleau</text>
+  </svg>`,
 };

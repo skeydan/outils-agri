@@ -35,6 +35,17 @@ export const TECHNIQUES = [
     sources: ['wiki-travail-sol'],
   },
   {
+    id: 'dechaumage',
+    term: { fr: 'Déchaumage', de: 'Stoppelbearbeitung', en: 'Stubble cultivation' },
+    alt: { fr: 'déchaumer' },
+    drawing: 't-dechaumage',
+    body: {
+      fr: 'Le déchaumage est un travail superficiel du sol réalisé après la récolte, pour casser et enfouir les chaumes et les résidus de la culture précédente. Il accélère la décomposition des pailles, fait lever les graines d’adventices que l’on détruit ensuite, et limite certains ravageurs. Un travail trop profond (plus de 5 à 7 cm) dessèche le sol ; les passages répétés consomment du carburant et peuvent tasser le sol.',
+      en: 'Stubble cultivation is a shallow soil-working pass made after harvest to break up and bury the stubble and residues of the previous crop. It speeds up straw decomposition, brings weed seeds up to germinate so they can be destroyed, and limits some pests. Working too deep (more than 5–7 cm) dries the soil; repeated passes use fuel and can compact the ground.',
+    },
+    sources: ['wiki-dechaumage', 'wiki-grubber'],
+  },
+  {
     id: 'composter',
     term: { fr: 'Composter', de: 'Kompostieren', en: 'Composting' },
     drawing: 't-compost',
@@ -98,4 +109,6 @@ export const TECH_SOURCE_ORDER = [
   'wiki-paillage',
   'wiki-broyeur',
   'wiki-goutte',
+  'wiki-dechaumage',
+  'wiki-grubber',
 ];

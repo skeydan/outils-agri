@@ -161,4 +161,25 @@ export const TECHNIQUE_DRAWINGS = {
     </g>
     <text x="80" y="116" class="lbl-s" text-anchor="middle">1 bar suffit</text>
   </svg>`,
+
+  't-dechaumage': `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="74" width="160" height="38" class="soil"/>
+    <rect x="0" y="74" width="160" height="6" class="soil-d"/>
+    <g class="s2">
+      <path d="M22 74 v-22"/><path d="M34 74 v-16"/><path d="M46 74 v-24"/><path d="M58 74 v-14"/>
+      <path d="M110 74 v-20"/><path d="M122 74 v-26"/><path d="M134 74 v-16"/>
+    </g>
+    <g class="s">
+      <path d="M64 36 h40 v9 h-40 z" class="metal"/>
+      <path d="M72 45 v22"/><path d="M84 45 v26"/><path d="M96 45 v22"/>
+    </g>
+    <g class="s2 metal">
+      <path d="M68 67 l8 0 l-4 8 z"/><path d="M80 71 l8 0 l-4 8 z"/><path d="M92 67 l8 0 l-4 8 z"/>
+    </g>
+    <g class="leaf">
+      <path d="M76 92 q6 -8 12 -2"/><path d="M90 98 q6 -8 12 -2"/>
+    </g>
+    <path d="M0 82 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">après récolte · 5 à 7 cm</text>
+  </svg>`,
 };
