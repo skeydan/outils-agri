@@ -350,18 +350,34 @@ export const ENTRIES = [
   {
     id: 'charrue',
     term: { fr: 'Charrue', de: 'Pflug', en: 'Plough' },
-    alt: { fr: 'charrue à versoir' },
+    alt: { fr: 'charrue à socs, charrue à versoir' },
     categories: ['sol'],
     drawing: 'charrue',
     body: {
-      fr: 'La charrue est l’instrument du labour. Un soc coupe horizontalement la terre au fond de la raie, un coutre la découpe verticalement, et un versoir soulève et retourne la bande de terre. La rasette prélève une bande superficielle et la dépose dans le sillon précédent. L’ensemble est porté par l’âge et fixé sur le sep. Contrairement à l’araire, la charrue à versoir est dissymétrique : elle rejette la terre d’un seul côté.',
-      en: 'The plough is the implement of ploughing. A share cuts the soil horizontally at the furrow bottom, a coulter cuts it vertically, and a mouldboard lifts and turns the furrow slice. A skim coulter takes a shallow slice and drops it into the previous furrow. The parts are carried by the beam and mounted on the plough body. Unlike the ard, the mouldboard plough is asymmetrical: it throws the soil to one side only.',
+      fr: 'La charrue est l’instrument du labour : elle découpe une bande de terre et la retourne. Dans la charrue à socs, dite aussi charrue à versoir, un soc coupe horizontalement la terre au fond de la raie, un coutre la découpe verticalement, et un versoir soulève et retourne la bande ; une rasette prélève une bande superficielle. L’ensemble est porté par l’âge et fixé sur le sep. La charrue à disques remplace cet ensemble par un ou plusieurs disques concaves : elle coupe et retourne la terre sans soc ni versoir. L’araire, plus ancien et symétrique, fend la surface sur une dizaine de centimètres sans la retourner. La charrue à socs, elle, est dissymétrique et rejette la terre d’un seul côté. Une sous-soleuse n’a ni soc ni versoir : ses dents fendent le sol en profondeur sans le retourner.',
+      en: 'The plough is the implement of ploughing: it cuts a slice of soil and turns it over. In the mouldboard plough (charrue à socs), a share cuts the soil horizontally at the furrow bottom, a coulter cuts it vertically, and a mouldboard lifts and turns the slice; a skim coulter takes a shallow slice. The parts are carried by the beam and mounted on the plough body. The disc plough replaces this set with one or more concave discs: it cuts and turns the soil without a share or mouldboard. The older, symmetrical ard scratches the surface to about ten centimetres without turning it. The mouldboard plough is asymmetrical and throws the soil to one side only. A subsoiler has neither share nor mouldboard: its tines crack the soil deep down without turning it.',
     },
     note: {
-      fr: 'En allemand, les pièces portent d’autres noms : Schar (soc), Sech (coutre), Streichblech (versoir), Vorschäler (rasette), Grindel (âge).',
-      en: 'In German the parts have other names: Schar (share), Sech (coulter), Streichblech (mouldboard), Vorschäler (skim coulter), Grindel (beam).',
+      fr: 'En allemand, les pièces portent d’autres noms : Schar ou Pflugschar (soc), Sech (coutre), Streichblech (versoir), Vorschäler (rasette), Grindel (âge) ; la charrue à disques se dit Scheibenpflug.',
+      en: 'In German the parts have other names: Schar or Pflugschar (share), Sech (coulter), Streichblech (mouldboard), Vorschäler (skim coulter), Grindel (beam); the disc plough is a Scheibenpflug.',
     },
-    sources: ['wiki-charrue', 'wiki-pflug'],
+    sources: ['wiki-charrue', 'wiki-pflug', 'wiki-araire'],
+  },
+  {
+    id: 'soc',
+    term: { fr: 'Soc', de: 'Pflugschar', en: 'Ploughshare' },
+    alt: { fr: 'soc de charrue', de: 'Schar', en: 'share' },
+    categories: ['sol'],
+    drawing: 'soc',
+    body: {
+      fr: 'Le soc est la pièce travaillante en acier fixée à l’avant du corps de charrue, devant le versoir. Il coupe horizontalement la bande de labour à la profondeur voulue ; le versoir, placé au-dessus et dans son prolongement, soulève ensuite cette bande et la retourne. C’est la pièce la plus exposée à l’usure : on le remplace périodiquement avec ses boulons, d’autant plus souvent que le sol est caillouteux. Une sous-soleuse n’a ni soc ni versoir : ses dents fendent le sol sans le retourner.',
+      en: 'The share is the steel working part fixed to the front of the plough body, ahead of the mouldboard. It cuts the furrow slice horizontally at the required depth; the mouldboard, set above and in line with it, then lifts the slice and turns it over. It is the part most exposed to wear: it is replaced periodically with its bolts, the more often on stony ground. A subsoiler has neither share nor mouldboard: its tines crack the soil without turning it.',
+    },
+    note: {
+      fr: 'À ne pas confondre avec le versoir : le soc coupe la bande, le versoir la retourne. Le soc s’use bien plus vite que le versoir.',
+      en: 'Not to be confused with the mouldboard: the share cuts the slice, the mouldboard turns it. The share wears much faster than the mouldboard.',
+    },
+    sources: ['wiki-soc', 'wiki-versoir', 'wiki-charrue', 'wiki-sous-soleuse'],
   },
 ];
 
@@ -405,4 +421,7 @@ export const SOURCE_ORDER = [
   'wiki-kreiselegge',
   'wiki-charrue',
   'wiki-pflug',
+  'wiki-soc',
+  'wiki-versoir',
+  'wiki-araire',
 ];

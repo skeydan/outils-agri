@@ -59,9 +59,9 @@ for (const device of Object.keys(devices)) {
       ok(await page.locator('#tabs a').count() === 4, `${tag} four tabs`);
       ok((await page.textContent('#tabs a[aria-current="page"]')) === label(lang, 'Outils et machines', 'Tools & machines'), `${tag} tab label`);
       ok(await page.isVisible('[data-tab-panel="outils"]') && !(await page.isVisible('[data-tab-panel="techniques"]')), `${tag} only the glossary panel`);
-      ok(await page.locator('#tab-outils .entry').count() === 24, `${tag} 24 glossary cards`);
-      ok(await page.locator('#tab-outils .entry .term').count() === 24 * 3, `${tag} three terms per card`);
-      ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 24, `${tag} a source on every card`);
+      ok(await page.locator('#tab-outils .entry').count() === 29, `${tag} 29 glossary cards`);
+      ok(await page.locator('#tab-outils .entry .term').count() === 29 * 3, `${tag} three terms per card`);
+      ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 29, `${tag} a source on every card`);
       ok(await page.isVisible('#sources-outils'), `${tag} source list at the bottom`);
       let overflow = await overflowOf(page);
       ok(overflow <= 0, `${tag} glossary: horizontal overflow ${overflow}px`);
@@ -69,7 +69,7 @@ for (const device of Object.keys(devices)) {
 
       await page.click('#tabs a[data-tab="techniques"]');
       await route(page, 'techniques/main');
-      ok(await page.locator('#tab-techniques .entry').count() === 9, `${tag} 9 techniques`);
+      ok(await page.locator('#tab-techniques .entry').count() === 17, `${tag} 17 techniques`);
       ok(await page.isVisible('[data-tab-panel="techniques"]') && !(await page.isVisible('[data-tab-panel="outils"]')), `${tag} only the techniques panel`);
       ok(await page.evaluate(() => window.scrollY === 0), `${tag} tab change scrolls to the top`);
       overflow = await overflowOf(page);

@@ -346,6 +346,21 @@ export const SOURCES = {
     url: 'https://de.wikipedia.org/wiki/Pflug',
     note: 'Pflug : Gerät zum Lockern und Wenden des Ackerbodens ; Schar, Streichblech, Sech, Vorschäler, Grindel ; französisch Charrue, englisch Plough.',
   },
+  'wiki-soc': {
+    title: 'Wikipédia (fr), « Soc »',
+    url: 'https://fr.wikipedia.org/wiki/Soc',
+    note: 'Soc : pièce travaillante qui coupe horizontalement la bande de labour à la profondeur voulue, avant que le versoir ne la soulève ; acier résistant à l’usure, remplacé périodiquement avec ses boulons. Dernière modification le 8 février 2025 ; consulté le 1er décembre 2026.',
+  },
+  'wiki-versoir': {
+    title: 'Wikipédia (fr), « Versoir »',
+    url: 'https://fr.wikipedia.org/wiki/Versoir',
+    note: 'Versoir : pièce située au-dessus du soc, dans son prolongement, qui soulève et renverse la bande découpée par le coutre et le soc ; il s’use moins vite que le soc. Dernière modification le 4 mai 2026 ; consulté le 1er décembre 2026.',
+  },
+  'wiki-araire': {
+    title: 'Wikipédia (fr), « Araire »',
+    url: 'https://fr.wikipedia.org/wiki/Araire',
+    note: 'Araire : outil symétrique sans versoir, à soc pointu, qui fend la terre sans la retourner ; travail superficiel, environ 10 cm. Dernière modification le 23 novembre 2026 ; consulté le 1er décembre 2026.',
+  },
   'wiki-decompacteur': {
     title: 'Wikipédia (fr), « Décompacteur »',
     url: 'https://fr.wikipedia.org/wiki/D%C3%A9compacteur',

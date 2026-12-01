@@ -13,12 +13,12 @@ Planned address: <https://agri.divergences.xyz> (GitHub Pages).
 
 A tab bar at the top with four tabs:
 
-- **Outils et machines** (`#outils`): a glossary of **26 tools and machines**
-  (28 cards, because the grelinette and the bêche each belong to two
+- **Outils et machines** (`#outils`): a glossary of **27 tools and machines**
+  (29 cards, because the grelinette and the bêche each belong to two
   categories), grouped into four categories:
-  - **Travail du sol** (12): sous-soleuse, décompacteur, fissurateur,
+  - **Travail du sol** (13): sous-soleuse, décompacteur, fissurateur,
     grelinette, rotavator, bêche, herse, épierreuse, rouleau, déchaumeur,
-    rotative, charrue.
+    rotative, charrue, soc.
   - **Broyage et fauche** (3): broyeur de végétaux, gyrobroyeur, tronçonneuse.
   - **Outils à main** (8): grelinette, râteau (Harke/Rechen), tournevis,
     bêche, scie à onglet, équerre, visseuse, griffe (Handgrubber).

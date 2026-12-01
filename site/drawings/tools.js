@@ -447,4 +447,17 @@ export const TOOL_DRAWINGS = {
     <path d="M0 96 h160" class="s2 dash" stroke-dasharray="3 3"/>
     <text x="80" y="116" class="lbl-s" text-anchor="middle">soc · versoir · rasette</text>
   </svg>`,
+
+  soc: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="86" width="160" height="34" class="soil"/>
+    <rect x="0" y="86" width="160" height="6" class="soil-d"/>
+    <path d="M0 86 h68" class="s2"/>
+    <path d="M68 86 h30 q16 0 20 -12 q4 -13 -14 -17 l-34 0 z" class="soil-d"/>
+    <path d="M66 90 q20 2 32 -9 q10 -9 3 -20" class="metal" fill="none" stroke-width="4"/>
+    <path d="M56 95 l16 -6 l7 8 l-19 7 z" class="metal"/>
+    <path d="M84 61 h34" class="metal" stroke-width="4"/>
+    <path d="M100 61 v22" class="metal-d"/>
+    <path d="M0 98 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">soc coupe · versoir retourne</text>
+  </svg>`,
 };
