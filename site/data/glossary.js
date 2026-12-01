@@ -33,6 +33,7 @@ export const ENTRIES = [
   {
     id: 'decompacteur',
     term: { fr: 'Décompacteur', de: 'Untergrundlockerer', en: 'Decompactor' },
+    alt: { fr: 'ameublisseur, fissurateur, ripper', en: 'ripper, soil loosener' },
     unsure: ['de'],
     categories: ['sol'],
     drawing: 'decompacteur',
@@ -346,6 +347,22 @@ export const ENTRIES = [
     },
     sources: ['wiki-herse-rotative', 'wiki-kreiselegge'],
   },
+  {
+    id: 'charrue',
+    term: { fr: 'Charrue', de: 'Pflug', en: 'Plough' },
+    alt: { fr: 'charrue à versoir' },
+    categories: ['sol'],
+    drawing: 'charrue',
+    body: {
+      fr: 'La charrue est l’instrument du labour. Un soc coupe horizontalement la terre au fond de la raie, un coutre la découpe verticalement, et un versoir soulève et retourne la bande de terre. La rasette prélève une bande superficielle et la dépose dans le sillon précédent. L’ensemble est porté par l’âge et fixé sur le sep. Contrairement à l’araire, la charrue à versoir est dissymétrique : elle rejette la terre d’un seul côté.',
+      en: 'The plough is the implement of ploughing. A share cuts the soil horizontally at the furrow bottom, a coulter cuts it vertically, and a mouldboard lifts and turns the furrow slice. A skim coulter takes a shallow slice and drops it into the previous furrow. The parts are carried by the beam and mounted on the plough body. Unlike the ard, the mouldboard plough is asymmetrical: it throws the soil to one side only.',
+    },
+    note: {
+      fr: 'En allemand, les pièces portent d’autres noms : Schar (soc), Sech (coutre), Streichblech (versoir), Vorschäler (rasette), Grindel (âge).',
+      en: 'In German the parts have other names: Schar (share), Sech (coulter), Streichblech (mouldboard), Vorschäler (skim coulter), Grindel (beam).',
+    },
+    sources: ['wiki-charrue', 'wiki-pflug'],
+  },
 ];
 
 // Source ids used by this tab, in the order they are numbered at the bottom.
@@ -386,4 +403,6 @@ export const SOURCE_ORDER = [
   'wiki-grubber',
   'wiki-herse-rotative',
   'wiki-kreiselegge',
+  'wiki-charrue',
+  'wiki-pflug',
 ];

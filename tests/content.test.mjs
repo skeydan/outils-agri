@@ -23,7 +23,7 @@ test('every technique has three terms, both explanations and a source', () => {
     }
     assert.match(TECHNIQUE_DRAWINGS[e.drawing] ?? '', /^<svg[\s>]/, `${e.id}: drawing`);
   }
-  assert.equal(TECHNIQUES.length, 9);
+  assert.equal(TECHNIQUES.length, 17);
 });
 
 test('techniques: listed sources all exist and are cited', () => {

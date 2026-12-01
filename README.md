@@ -13,11 +13,12 @@ Planned address: <https://agri.divergences.xyz> (GitHub Pages).
 
 A tab bar at the top with four tabs:
 
-- **Outils et machines** (`#outils`): a glossary of **22 tools and machines**
-  (24 cards, because the grelinette and the bêche each belong to two
+- **Outils et machines** (`#outils`): a glossary of **26 tools and machines**
+  (28 cards, because the grelinette and the bêche each belong to two
   categories), grouped into four categories:
-  - **Travail du sol** (8): sous-soleuse, décompacteur, fissurateur,
-    grelinette, rotavator, déchaumeur, rotative, bêche.
+  - **Travail du sol** (12): sous-soleuse, décompacteur, fissurateur,
+    grelinette, rotavator, bêche, herse, épierreuse, rouleau, déchaumeur,
+    rotative, charrue.
   - **Broyage et fauche** (3): broyeur de végétaux, gyrobroyeur, tronçonneuse.
   - **Outils à main** (8): grelinette, râteau (Harke/Rechen), tournevis,
     bêche, scie à onglet, équerre, visseuse, griffe (Handgrubber).
@@ -28,8 +29,10 @@ A tab bar at the top with four tabs:
   shorter English version), the three terms **FR / DE / EN**, and its source.
   A `?` marks a German or English equivalent that still needs checking; the
   list is in the report of the build and in the data file.
-- **Techniques** (`#techniques`): 9 techniques — sous-solage, labour, travail
-  du sol, déchaumage, composter, faux semis, engrais verts, broyat, irrigation
+- **Techniques** (`#techniques`): 17 techniques — sous-solage, décompactage,
+  labour, travail du sol, travail superficiel, hersage, fraisage, billonnage,
+  pseudo-labour, semis direct, techniques culturales simplifiées (TCS),
+  déchaumage, composter, faux semis, engrais verts, broyat, irrigation
   goutte-à-goutte — each with its own sketch, explanation and three terms.
 - **Engrais verts** (`#engraisverts`): 12 green manures and service plants —
   phacélie, vesce commune, vesce velue, consoude, tournesol, topinambour,
@@ -169,7 +172,7 @@ site/
   assets/ui.js            small DOM helpers
   css/agri.css            cards, term tables, sketches, SVG colours
   data/glossary.js        the tools and 4 categories
-  data/techniques.js      the 9 techniques
+  data/techniques.js      the 17 techniques
   data/engraisverts.js    the 12 green manures, services and source order
   data/sketches.js        the 12 large sketches (titles, legends, texts)
   data/sources.js         every source, by id
@@ -216,6 +219,10 @@ saving for drip irrigation).
 
 German and English equivalents marked with `?`:
 
+- **Décompactage** — EN `Deep loosening` (also *decompaction*; the English name
+  of the process is not settled).
+- **Pseudo-labour** — DE `Nichtwendende Bodenbearbeitung` and EN
+  `Non-inversion tillage` (descriptive labels; check native usage).
 - **Décompacteur** — DE `Untergrundlockerer` (the German name covers the whole
   deep-loosening family; check against the machine).
 - **Fissurateur** — DE `Fissurator` and EN `soil fissurer` (neither is a

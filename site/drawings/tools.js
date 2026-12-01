@@ -429,4 +429,22 @@ export const TOOL_DRAWINGS = {
     <path d="M0 94 h160" class="s2 dash" stroke-dasharray="3 3"/>
     <text x="80" y="116" class="lbl-s" text-anchor="middle">rotors verticaux · dents · rouleau</text>
   </svg>`,
+
+  charrue: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="88" width="160" height="32" class="soil"/>
+    <rect x="0" y="88" width="160" height="5" class="soil-d"/>
+    <g class="s">
+      <path d="M18 60 h104" class="metal" stroke-width="4"/>
+      <circle cx="30" cy="82" r="10" class="metal"/><circle cx="30" cy="82" r="3" class="metal-d"/>
+      <path d="M30 72 v-12" class="metal"/>
+      <path d="M54 60 v-8 h36 v8" class="s2"/>
+      <path d="M96 60 v14" class="metal"/>
+      <path d="M104 74 l22 8 l-8 14 l-26 -12 z" class="metal"/>
+      <path d="M124 82 q18 8 10 24 q-14 0 -22 -14 z" class="soil-d"/>
+      <path d="M88 64 v22" class="metal-d"/>
+      <path d="M82 86 l12 0 l-6 9 z" class="metal-d"/>
+    </g>
+    <path d="M0 96 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">soc · versoir · rasette</text>
+  </svg>`,
 };

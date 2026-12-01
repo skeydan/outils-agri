@@ -84,7 +84,7 @@ export const SOURCES = {
   'wiki-labour': {
     title: 'Wikipédia (fr), « Labour »',
     url: 'https://fr.wikipedia.org/wiki/Labour',
-    note: 'Retournement de la couche arable, préparation du lit de semence, formation possible d’une semelle.',
+    note: 'Labour ou labourage : ouverture et retournement de la couche arable ; labours légers 10–15 cm, moyens 15–30 cm, profonds 30–40 cm, défoncement au-delà de 40 cm.',
   },
   'wiki-travail-sol': {
     title: 'Wikipédia (fr), « Travail du sol »',
@@ -335,5 +335,75 @@ export const SOURCES = {
     title: 'Wikipédia (en), « Trifolium incarnatum »',
     url: 'https://en.wikipedia.org/wiki/Trifolium_incarnatum',
     note: 'Légumineuse annuelle, fleur rouge, nectar et pollinisateurs.',
+  },
+  'wiki-charrue': {
+    title: 'Wikipédia (fr), « Charrue »',
+    url: 'https://fr.wikipedia.org/wiki/Charrue',
+    note: 'Charrue : instrument du labour ; soc, versoir, rasette, coutre, âge et sep ; équivalents allemand Pflug et anglais plough.',
+  },
+  'wiki-pflug': {
+    title: 'Wikipédia (de), « Pflug »',
+    url: 'https://de.wikipedia.org/wiki/Pflug',
+    note: 'Pflug : Gerät zum Lockern und Wenden des Ackerbodens ; Schar, Streichblech, Sech, Vorschäler, Grindel ; französisch Charrue, englisch Plough.',
+  },
+  'wiki-decompacteur': {
+    title: 'Wikipédia (fr), « Décompacteur »',
+    url: 'https://fr.wikipedia.org/wiki/D%C3%A9compacteur',
+    note: 'Décompactage : ameublissement profond sans retournement, 30–40 cm selon la zone, sous-soleuse vers 50 cm, frontière subjective ; allemand Tiefenlockerung.',
+  },
+  'wiki-semis-direct': {
+    title: 'Wikipédia (fr), « Semis direct »',
+    url: 'https://fr.wikipedia.org/wiki/Semis_direct',
+    note: 'Semis direct ou culture sans labour : graine placée sans travail du sol, travail localisé à la ligne de semis ; souvent confondu avec les techniques sans labour (TSL).',
+  },
+  'wiki-direktsaat': {
+    title: 'Wikipédia (de), « Direktsaat »',
+    url: 'https://de.wikipedia.org/wiki/Direktsaat',
+    note: 'Direktsaat : Ackerbau ohne Bodenbearbeitung vor der Saat, Mulch auf der Oberfläche, schmale Schlitze ; englisch no-till farming.',
+  },
+  'wiki-no-till': {
+    title: 'Wikipédia (en), « No-till farming »',
+    url: 'https://en.wikipedia.org/wiki/No-till_farming',
+    note: 'No-till, zero tillage or direct drilling: crops grown without disturbing the soil through tillage.',
+  },
+  'wiki-tcs': {
+    title: 'Wikipédia (fr), « Techniques culturales simplifiées »',
+    url: 'https://fr.wikipedia.org/wiki/Techniques_culturales_simplifi%C3%A9es',
+    note: 'TCS : partie des techniques culturales sans labour (TCSL), avec le semis direct ; travail du sol réduit, résidus conservés, critique du labour profond.',
+  },
+  'wiki-konservierende-bodenbearbeitung': {
+    title: 'Wikipédia (de), « Konservierende Bodenbearbeitung »',
+    url: 'https://de.wikipedia.org/wiki/Konservierende_Bodenbearbeitung',
+    note: 'Konservierende Bodenbearbeitung : nicht wendendes System, reduzierte Bodenbearbeitung, 38 % der Ackerfläche ; englisch conservation tillage, mulch/ridge/no-till.',
+  },
+  'hal-tcs': {
+    title: 'INRAE/HAL (2013), « Performances, solutions techniques et conception de systèmes de culture pour accompagner le développement des techniques culturales simplifiées »',
+    url: 'https://hal.inrae.fr/hal-04659163v1',
+    note: 'Article bilingue français/anglais qui associe « techniques culturales simplifiées » (TCS) à « reduced tillage ».',
+  },
+  'wiki-pseudo-labour': {
+    title: 'Wikipédia (fr), « Pseudo-labour »',
+    url: 'https://fr.wikipedia.org/wiki/Pseudo-labour',
+    note: 'Pseudo-labour : technique culturale simplifiée qui remplace le labour sans retourner la terre ; 5–8 cm, 10–15 cm au cultivateur, 25–30 cm à la charrue-chisel.',
+  },
+  'wiki-dammkultur': {
+    title: 'Wikipédia (de), « Dammkultur »',
+    url: 'https://de.wikipedia.org/wiki/Dammkultur',
+    note: 'Dammkultur, Dammsaat ou Dammanbau : culture sur billons pour les sols humides, Dämme und Furchen, Dammfräse mit 45–90 cm Abstand ; englisch hilling, französisch buttage.',
+  },
+  'wiki-buttage': {
+    title: 'Wikipédia (fr), « Buttage »',
+    url: 'https://fr.wikipedia.org/wiki/Buttage',
+    note: 'Buttage : ramener la terre en butte au pied des plantes ; racines adventives, blanchiment, asperge, poireau, pomme de terre, vigne ; allemand Dammkultur, anglais hilling.',
+  },
+  'wiki-culture-billons': {
+    title: 'Wikipédia (fr), « Culture sur billons »',
+    url: 'https://fr.wikipedia.org/wiki/Culture_sur_billons',
+    note: 'Culture sur billons : buttes d’environ 15–20 cm, sommet aplati, pour limiter l’excès d’humidité et cultiver les sols argileux.',
+  },
+  'wiki-bodenbearbeitung': {
+    title: 'Wikipédia (de), « Bodenbearbeitung »',
+    url: 'https://de.wikipedia.org/wiki/Bodenbearbeitung',
+    note: 'Pflügen (Wendung), Eggen und Fräsen ; Sekundärbodenbearbeitung auf höchstens 10 cm, Primärbodenbearbeitung bis zur Krumentiefe, Tiefenlockerung/Tiefpflügen 15–35 cm.',
   },
 };
