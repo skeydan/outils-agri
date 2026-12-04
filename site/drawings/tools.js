@@ -460,4 +460,21 @@ export const TOOL_DRAWINGS = {
     <path d="M0 98 h160" class="s2 dash" stroke-dasharray="3 3"/>
     <text x="80" y="116" class="lbl-s" text-anchor="middle">soc coupe · versoir retourne</text>
   </svg>`,
+
+  chisel: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="78" width="160" height="42" class="soil"/>
+    <rect x="0" y="78" width="160" height="6" class="soil-d"/>
+    <rect x="0" y="100" width="160" height="4" class="soil-d" opacity=".5"/>
+    <g class="s">
+      <path d="M18 62 h124 v9 h-124 z" class="metal"/>
+      <path d="M40 62 v-12 h20 v12" class="s2"/>
+      <path d="M48 71 v26"/><path d="M80 71 v34"/><path d="M112 71 v26"/>
+      <circle cx="146" cy="72" r="11" class="metal"/><circle cx="146" cy="72" r="4" class="metal-d"/>
+    </g>
+    <g class="s2 metal">
+      <path d="M42 94 l12 0 l-6 8 z"/><path d="M74 100 l12 0 l-6 8 z"/><path d="M106 94 l12 0 l-6 8 z"/>
+    </g>
+    <path d="M0 90 h160" class="s2 dash" stroke-dasharray="3 3"/>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">dents étroites · fend sans retourner</text>
+  </svg>`,
 };

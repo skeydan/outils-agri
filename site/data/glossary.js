@@ -379,6 +379,23 @@ export const ENTRIES = [
     },
     sources: ['wiki-soc', 'wiki-versoir', 'wiki-charrue', 'wiki-sous-soleuse'],
   },
+  {
+    id: 'chisel',
+    term: { fr: 'Chisel', de: 'Schwergrubber', en: 'Chisel plough' },
+    alt: { fr: 'charrue-chisel, cultivateur à dents', en: 'chisel plow' },
+    unsure: ['de'],
+    categories: ['sol'],
+    drawing: 'chisel',
+    body: {
+      fr: 'Cultivateur lourd à dents étroites et rigides, tiré en profondeur (souvent 25 à 30 cm) sans retourner la terre. Les dents fendent le sol et brisent une semelle de labour ou une zone tassée, en laissant les résidus en surface. On l’appelle aussi charrue-chisel ; la pièce qui fend le sol est la dent de chisel.',
+      en: 'A heavy cultivator with narrow, rigid tines, drawn to work deep (often 25–30 cm) without turning the soil. The tines crack the soil and break a plough pan or compacted layer, leaving residues on the surface. Also called a chisel plough; the part that splits the soil is the chisel tine.',
+    },
+    note: {
+      fr: 'Plus profond qu’un déchaumeur (5 à 7 cm), moins profond qu’une sous-soleuse (≈ 50 cm). En allemand, la dent se dit Meißelschar.',
+      en: 'Deeper than a stubble cultivator (5–7 cm), shallower than a subsoiler (≈ 50 cm). In German the tine is a Meißelschar.',
+    },
+    sources: ['wiki-pseudo-labour', 'wiki-grubber'],
+  },
 ];
 
 // Source ids used by this tab, in the order they are numbered at the bottom.
@@ -417,6 +434,7 @@ export const SOURCE_ORDER = [
   'wiki-rouleau',
   'wiki-dechaumage',
   'wiki-grubber',
+  'wiki-pseudo-labour',
   'wiki-herse-rotative',
   'wiki-kreiselegge',
   'wiki-charrue',
