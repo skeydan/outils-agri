@@ -421,4 +421,29 @@ export const SOURCES = {
     url: 'https://de.wikipedia.org/wiki/Bodenbearbeitung',
     note: 'Pflügen (Wendung), Eggen und Fräsen ; Sekundärbodenbearbeitung auf höchstens 10 cm, Primärbodenbearbeitung bis zur Krumentiefe, Tiefenlockerung/Tiefpflügen 15–35 cm.',
   },
+  'wiki-pelle': {
+    title: 'Wikipédia (fr), « Pelle (outil) »',
+    url: 'https://fr.wikipedia.org/wiki/Pelle_(outil)',
+    note: 'La pelle est un outil de travail destiné à déplacer des matériaux meubles ou pulvérulents.',
+  },
+  'wiki-tariere': {
+    title: 'Wikipédia (fr), « Tarière »',
+    url: 'https://fr.wikipedia.org/wiki/Tari%C3%A8re',
+    note: 'Outil qui perce le sol, manuel ou mécanique ; en agriculture, des outils de plus grande taille servent à forer le sol.',
+  },
+  'wiki-planteuse': {
+    title: 'Wikipédia (fr), « Planteuse »',
+    url: 'https://fr.wikipedia.org/wiki/Planteuse',
+    note: 'Machine destinée aux plantations mécaniques de plants à racines nues ou en mottes.',
+  },
+  'chambre82-couts-plantation': {
+    title: 'Chambre d’agriculture de Tarn-et-Garonne, « Coûts de plantation en arboriculture fruitière », 2023',
+    url: 'https://agri82.chambres-agriculture.fr/fileadmin/user_upload/285_chambre_dagriculture_-_tarn_et_garonne/Interface/1-S_informer/Productions_vegetales/Arboriculture/coutsdeplantation_arboraisin_2023.pdf',
+    note: 'Fiches kiwi T-bar (p. 18) et prunier domestique gobelet (p. 14) : jalonnage et tuteurage, piquets, T-bar, fils de fer ; chaque poste est chiffré en heures de main-d’œuvre et en heures de mécanisation séparées, le poste Plantation à 0 heure machine.',
+  },
+  'gab-kiwi': {
+    title: 'Réseau GAB/FRAB, fiche technique n°24 « Kiwi »',
+    url: 'https://www.agrobio-bretagne.org/voy_content/uploads/2021/12/FicheFL24_kiwi.pdf',
+    note: 'Palissage du kiwi : T-bar (5 m entre rangs, 3–5 m sur le rang) et pergola (généralement 6 × 6 m).',
+  },
 };

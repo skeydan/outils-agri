@@ -41,9 +41,9 @@ A tab bar at the top with four tabs:
   C/N ratio, the nitrogen behaviour, the sowing window and a short chemistry
   text. The sunflower (*Helianthus annuus*) and the Jerusalem artichoke
   (*Helianthus tuberosus*) are kept as two distinct entries of the same genus.
-- **Esquisses thématiques** (`#esquisses`): 12 large drawings, each with a
+- **Esquisses thématiques** (`#esquisses`): 13 large drawings, each with a
   numbered legend and a text naming the tools in play. The first three show a
-  process from start to finish; the next nine show a machine, a gesture or a
+  process from start to finish; the next ten show a machine, a gesture or a
   technique in context:
   1. *Préparer un sol sans le retourner* — sous-soleuse, semelle compacte,
      grelinette, engrais vert, vers de terre.
@@ -68,6 +68,9 @@ A tab bar at the top with four tabs:
       infiltration après.
   12. *Le cycle du couvert* — semis, couverture, destruction, enfouissement ;
       s’appuie sur les plantes de l’onglet engrais verts.
+  13. *Planter : avec quoi, et qu’est-ce qu’on met ?* — pelle, tarière, planteuse
+      (« avec quoi ») ; tuteur, piquet, T-bar, pergola, fils de fer (« ce qu’on met ») ;
+      le mot « proxy » expliqué en mots simples.
 
 The interface is French/English (browser language, with a switch). The
 explanations are French; English versions are provided for the glossary and
@@ -174,7 +177,7 @@ site/
   data/glossary.js        the tools and 4 categories
   data/techniques.js      the 17 techniques
   data/engraisverts.js    the 12 green manures, services and source order
-  data/sketches.js        the 12 large sketches (titles, legends, texts)
+  data/sketches.js        the 13 large sketches (titles, legends, texts)
   data/sources.js         every source, by id
   drawings/tools.js       one hand-drawn SVG per tool
   drawings/techniques.js  one hand-drawn SVG per technique
