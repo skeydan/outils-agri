@@ -11,9 +11,9 @@ import { sourceNumbers, citeHtml, sourceList } from './common.js';
 export const STR = {
   's.title': { en: 'Thematic sketches', fr: 'Esquisses thématiques', de: 'Thematische Skizzen' },
   's.lead': {
-    en: 'Twelve drawings showing a process, a machine or a technique in context, with the tools that take part in it. The numbered legend under each drawing names them.',
-    fr: 'Douze dessins qui montrent un processus, une machine ou une technique en contexte, avec les outils qui y participent. La légende numérotée sous chaque dessin les nomme.',
-    de: 'Zwölf Zeichnungen, die einen Ablauf, eine Maschine oder eine Technik im Zusammenhang zeigen, mit den beteiligten Geräten. Die nummerierte Legende unter jeder Zeichnung benennt sie.',
+    en: 'Thirteen drawings showing a process, a machine or a technique in context, with the tools that take part in it. The numbered legend under each drawing names them.',
+    fr: 'Treize dessins qui montrent un processus, une machine ou une technique en contexte, avec les outils qui y participent. La légende numérotée sous chaque dessin les nomme.',
+    de: 'Dreizehn Zeichnungen, die einen Ablauf, eine Maschine oder eine Technik im Zusammenhang zeigen, mit den beteiligten Geräten. Die nummerierte Legende unter jeder Zeichnung benennt sie.',
   },
   's.legend': { en: 'In the drawing', fr: 'Dans le dessin', de: 'Im Bild' },
   's.sources': { en: 'Sources of this tab', fr: 'Sources de cet onglet', de: 'Quellen dieses Tabs' },

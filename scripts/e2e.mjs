@@ -59,8 +59,8 @@ for (const device of Object.keys(devices)) {
       ok(await page.locator('#tabs a').count() === 4, `${tag} four tabs`);
       ok((await page.textContent('#tabs a[aria-current="page"]')) === label(lang, 'Outils et machines', 'Tools & machines'), `${tag} tab label`);
       ok(await page.isVisible('[data-tab-panel="outils"]') && !(await page.isVisible('[data-tab-panel="techniques"]')), `${tag} only the glossary panel`);
-      ok(await page.locator('#tab-outils .entry').count() === 29, `${tag} 29 glossary cards`);
-      ok(await page.locator('#tab-outils .entry .term').count() === 29 * 3, `${tag} three terms per card`);
+      ok(await page.locator('#tab-outils .entry').count() === 30, `${tag} 30 glossary cards`);
+      ok(await page.locator('#tab-outils .entry .term').count() === 30 * 3, `${tag} three terms per card`);
       ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 29, `${tag} a source on every card`);
       ok(await page.isVisible('#sources-outils'), `${tag} source list at the bottom`);
       let overflow = await overflowOf(page);
@@ -89,9 +89,9 @@ for (const device of Object.keys(devices)) {
 
       await page.click('#tabs a[data-tab="esquisses"]');
       await route(page, 'esquisses/main');
-      ok(await page.locator('figure.sketch').count() === 12, `${tag} 12 sketches`);
-      ok(await page.locator('figure.sketch svg').count() === 12, `${tag} 12 SVG drawings`);
-      ok(await page.locator('.sketch-legend').count() === 12, `${tag} 12 legends`);
+      ok(await page.locator('figure.sketch').count() === 13, `${tag} 13 sketches`);
+      ok(await page.locator('figure.sketch svg').count() === 13, `${tag} 13 SVG drawings`);
+      ok(await page.locator('.sketch-legend').count() === 13, `${tag} 13 legends`);
       overflow = await overflowOf(page);
       ok(overflow <= 0, `${tag} sketches: horizontal overflow ${overflow}px`);
       await page.screenshot({ path: `${SHOTS}/esquisses-${device}-${scheme}-${lang}.png`, fullPage: true });

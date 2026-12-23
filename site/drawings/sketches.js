@@ -882,4 +882,59 @@ export const SKETCH_DRAWINGS = {
       </marker>
     </defs>
   </svg>`,
+  'sk-plantation': `<svg viewBox="0 0 960 560" role="img" aria-label="Pelle, tarière et planteuse d’un côté ; tuteur, piquet, T-bar, pergola et fils de fer de l’autre">
+    <text x="245" y="45" class="lbl" text-anchor="middle">AVEC QUOI — l’outil ou la machine</text>
+    <text x="715" y="45" class="lbl" text-anchor="middle">CE QU’ON MET — le matériel laissé en place</text>
+    <path d="M480 70 L480 520" class="s2" stroke-dasharray="4 6"/>
+
+    <rect x="40" y="430" width="410" height="90" class="soil"/>
+    <path d="M40 430 h410" class="s"/>
+    <rect x="210" y="430" width="55" height="60" class="soil-d"/>
+
+    <path d="M95 180 L130 330" class="s"/>
+    <path d="M118 330 q25 35 50 8 l-12 -28 z" class="metal"/>
+    ${badge(100, 165, 1)}
+
+    <rect x="228" y="170" width="34" height="22" class="metal-d"/>
+    <path d="M245 192 L245 460" class="s"/>
+    <path d="M228 230 l34 18 l-34 18 l34 18 l-34 18 l34 18 l-34 18 l34 18" class="metal"/>
+    ${badge(288, 200, 2)}
+
+    <rect x="330" y="300" width="95" height="45" class="metal"/>
+    <circle cx="348" cy="352" r="15" class="metal-d"/><circle cx="348" cy="352" r="5" class="metal"/>
+    <circle cx="408" cy="352" r="15" class="metal-d"/><circle cx="408" cy="352" r="5" class="metal"/>
+    <path d="M378 345 L378 428" class="s"/>
+    <circle cx="378" cy="445" r="10" class="leaf"/>
+    ${badge(437, 283, 3)}
+
+    <rect x="510" y="430" width="410" height="90" class="soil"/>
+    <path d="M510 430 h410" class="s"/>
+
+    <path d="M570 430 L570 330" class="s"/>
+    <circle cx="570" cy="315" r="20" class="leaf"/>
+    <circle cx="552" cy="332" r="13" class="leaf"/>
+    <circle cx="588" cy="332" r="13" class="leaf"/>
+    <rect x="600" y="340" width="7" height="90" class="wood"/>
+    <path d="M570 360 L600 360" class="s2"/>
+    ${badge(622, 322, 4)}
+
+    <rect x="648" y="310" width="13" height="120" class="wood"/>
+    ${badge(682, 288, 5)}
+
+    <rect x="695" y="300" width="9" height="130" class="wood"/>
+    <rect x="675" y="295" width="50" height="7" class="wood"/>
+    <rect x="785" y="300" width="9" height="130" class="wood"/>
+    <rect x="765" y="295" width="50" height="7" class="wood"/>
+    <path d="M700 312 L790 312" class="s2"/>
+    <path d="M700 338 L790 338" class="s2"/>
+    ${badge(740, 272, 6)}
+    ${badge(745, 366, 8)}
+
+    <rect x="815" y="330" width="8" height="100" class="wood"/>
+    <rect x="900" y="330" width="8" height="100" class="wood"/>
+    <rect x="805" y="322" width="113" height="7" class="wood"/>
+    <rect x="805" y="345" width="113" height="5" class="wood"/>
+    <path d="M830 329 L830 345 M860 329 L860 345 M890 329 L890 345" class="s2"/>
+    ${badge(862, 300, 7)}
+  </svg>`,
 };
