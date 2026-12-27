@@ -89,12 +89,12 @@ export const SKETCHES = [
     ],
     body: {
       fr: [
-        'Le forage descend jusqu’à la nappe phréatique, la nappe libre la plus proche de la surface [6, 7]. Il est tubé, et une pompe y remonte l’eau vers la surface [8]. Un forage permet d’irriguer sans réseau collectif, dans le respect des règles locales de prélèvement.',
+        'Le forage descend jusqu’à la nappe phréatique, la nappe libre la plus proche de la surface [6, 7]. Il est tubé, et une pompe y remonte l’eau vers la surface [8]. Un forage permet d’irriguer sans réseau collectif.',
         'L’eau passe ensuite par une vanne électrique, commandée par un programmateur : elle ouvre le secteur à arroser pendant un temps donné, puis le referme [9]. La borne d’irrigation est le point de raccordement en bord de parcelle, avec sa vanne et parfois un régulateur de pression ou un compteur [10].',
         'La rampe de goutteurs apporte enfin l’eau à la base de chaque plante, goutte par goutte et à faible débit [11]. Le système travaille à une pression d’un bar, contre environ cinq pour l’aspersion, et limite ruissellement et évaporation [11].',
       ],
       en: [
-        'The borehole goes down to the water table, the free aquifer closest to the surface [6, 7]. It is cased, and a pump lifts the water to the surface [8]. A borehole allows irrigation without a collective network, subject to local abstraction rules.',
+        'The borehole goes down to the water table, the free aquifer closest to the surface [6, 7]. It is cased, and a pump lifts the water to the surface [8]. A borehole allows irrigation without a collective network.',
         'The water then passes an electric valve driven by a timer: it opens the sector to be watered for a set time, then closes it [9]. The irrigation hydrant is the connection point at the field edge, with its valve and sometimes a pressure regulator or a meter [10].',
         'The drip line finally brings water to the foot of each plant, drop by drop and at a low rate [11]. The system runs at one bar of pressure, against about five for sprinkling, and limits runoff and evaporation [11].',
       ],
@@ -567,12 +567,12 @@ export const SKETCHES = [
       fr: [
         '« Avec quoi » on plante : la pelle est un outil à main qui déplace la terre [22] ; la tarière perce des trous étroits et profonds, manuelle ou mécanique, et en agriculture des modèles de grande taille forent le sol [23] ; la planteuse est une machine destinée à la plantation mécanique de plants à racines nues ou en mottes [24]. Dans la plaquette de coûts de la Chambre d’agriculture de Tarn-et-Garonne (2023), le poste « Plantation » des fiches kiwi et prunier est chiffré en main-d’œuvre seule, sans aucune heure de mécanisation [25] : la référence régionale compte la plantation comme du travail manuel, les machines intervenant sur d’autres postes (piquets, fils de fer, installation d’irrigation).',
         '« Ce qu’on met » en place autour du plant : le tuteur est le petit piquet planté contre le tronc au moment de la plantation — les fiches de coûts parlent de « jalonnage et tuteurage » [25] ; les piquets portent ensuite la structure de palissage, par exemple le T-bar du kiwi, poteau en T avec fils de fer [25, 26], ou la pergola, structure horizontale généralement à 6 × 6 m [26].',
-        'Un mot rencontré dans les documents techniques : « proxy » signifie approximation par analogie. Faute de chiffres directs pour une espèce, on emprunte ceux d’une espèce proche — par exemple, faute de temps mesurés pour l’amandier, emprunter ceux du prunier gobelet [25]. Ce n’est pas une mesure de l’amandier : cela donne un ordre de grandeur, à faire valider localement.',
+        'Un mot rencontré dans les documents techniques : « proxy » signifie approximation par analogie. Faute de chiffres directs pour une espèce, on emprunte ceux d’une espèce proche — par exemple, faute de temps mesurés pour l’amandier, emprunter ceux du prunier gobelet [25]. Ce n’est pas une mesure de l’amandier : cela donne un ordre de grandeur.',
       ],
       en: [
         '“With what” one plants: the shovel is a hand tool that moves soil [22]; the auger bores narrow, deep holes, hand-operated or mechanical, and in agriculture larger models drill the soil [23]; the planter is a machine designed for mechanical planting of bare-root or balled plants [24]. In the 2023 cost sheet of the Tarn-et-Garonne chamber of agriculture, the “Planting” item of the kiwi and plum fiches is costed in labour only, with no mechanisation hour at all [25]: the regional reference counts planting as manual work, machines being used on other items (stakes, wires, irrigation installation).',
         '“What you install” around the plant: the stake is the small post driven against the trunk at planting time — the cost fiches speak of “staking and tutoring” [25]; posts then carry the training structure, for example the kiwi T-bar, a T-shaped post with wires [25, 26], or the pergola, a horizontal structure generally at 6 × 6 m [26].',
-        'A word found in technical documents: “proxy” means approximation by analogy. When no direct figures exist for a species, one borrows those of a close species — for example, failing measured times for almond, borrowing those of the goblet plum [25]. It is not a measurement of almond: it gives an order of magnitude, to be validated locally.',
+        'A word found in technical documents: “proxy” means approximation by analogy. When no direct figures exist for a species, one borrows those of a close species — for example, failing measured times for almond, borrowing those of the goblet plum [25]. It is not a measurement of almond: it gives an order of magnitude.',
       ],
     },
     sources: ['wiki-pelle', 'wiki-tariere', 'wiki-planteuse', 'chambre82-couts-plantation', 'gab-kiwi'],

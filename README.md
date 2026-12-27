@@ -198,15 +198,6 @@ scripts/e2e.mjs           browser checks
 Published at <https://agri.divergences.xyz/>: every push to `main` publishes
 `site/` on GitHub Pages (`.github/workflows/publish.yml`, no build step).
 
-The repository is local for now. To deploy, the owner:
-
-1. creates the GitHub repository `outils-agri`;
-2. adds it as a remote and pushes `main`;
-3. in **Settings > Pages**, sets **Source** to *GitHub Actions* and the
-   custom domain to `agri.divergences.xyz` (the workflow’s comment and the
-   `CNAME`-less Pages setting carry the domain);
-4. adds the DNS record at the registrar.
-
 The Docker image is an alternative: nginx with a strict content security
 policy (`deploy/default.conf.template`), listening on `$PORT` (default 8080).
 
@@ -245,8 +236,6 @@ German. The grelinette is written once and shown in two categories.
 Colours are checked for contrast in both themes; the SVG palette (steel,
 wood, leaf, soil, water) has dark-theme variants.
 
-## Licence and credits
+## Source credits
 
-Code: MIT, see [LICENSE](LICENSE). Text, data and our own drawings:
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), unless
-stated otherwise. No third-party image is included.
+The documentary sources are linked from the tool. No third-party image is included.

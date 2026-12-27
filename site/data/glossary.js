@@ -193,8 +193,8 @@ export const ENTRIES = [
     categories: ['eau'],
     drawing: 'forage',
     body: {
-      fr: 'Un forage est un trou creusé dans le sol, souvent tubé, pour atteindre une nappe d’eau. On y descend une pompe qui remonte l’eau vers la surface. Au jardin ou en agriculture, il permet d’irriguer sans dépendre d’un réseau collectif, dans le respect des règles locales de prélèvement.',
-      en: 'A borehole is a hole drilled into the ground, often cased, to reach a water table. A pump is lowered into it to bring water to the surface. In a garden or on a farm it allows irrigation without a collective network, subject to local abstraction rules.',
+      fr: 'Un forage est un trou creusé dans le sol, souvent tubé, pour atteindre une nappe d’eau. On y descend une pompe qui remonte l’eau vers la surface. Au jardin ou en agriculture, il permet d’irriguer sans dépendre d’un réseau collectif.',
+      en: 'A borehole is a hole drilled into the ground, often cased, to reach a water table. A pump is lowered into it to bring water to the surface. In a garden or on a farm it allows irrigation without a collective network.',
     },
     sources: ['wiki-forage'],
   },

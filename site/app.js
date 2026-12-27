@@ -31,8 +31,8 @@ const SHELL_STR = {
   'shell.home': { en: 'outils-agri', fr: 'outils-agri' },
   'shell.tabs': { en: 'Tabs', fr: 'Onglets' },
   footer: {
-    en: 'Independent personal project, no tracking. Texts and drawings are original; facts come from the sources listed at the bottom of each tab; language and theme are kept in the browser, nothing else.',
-    fr: 'Projet personnel indépendant, sans pistage. Textes et dessins originaux ; les faits viennent des sources citées en bas de chaque onglet ; la langue et le thème sont enregistrés dans le navigateur, rien d’autre.',
+    en: 'No tracking. Facts come from the sources listed at the bottom of each tab; language and theme are kept in the browser, nothing else.',
+    fr: 'Sans pistage. Les faits viennent des sources citées en bas de chaque onglet ; la langue et le thème sont enregistrés dans le navigateur, rien d’autre.',
   },
 };
 
