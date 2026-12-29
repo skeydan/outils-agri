@@ -2,10 +2,10 @@
 
 A small illustrated reference of farm tools, machines and techniques, in
 French, with the terms also given in German and English. Four tabs, hand-drawn
-SVG sketches, light and dark, works on phones. A static site: no backend, no
-build step, no tracking (language and theme are kept in the browser’s local
-storage, nothing else). Every factual statement and number comes from a
-source cited at the bottom of its tab.
+SVG sketches and credited photos, light and dark, works on phones. A static
+site: no backend, no build step, no tracking (language and theme are kept in
+the browser’s local storage, nothing else). Every factual statement and number
+comes from a source cited at the bottom of its tab.
 
 Planned address: <https://agri.divergences.xyz> (GitHub Pages).
 
@@ -13,15 +13,16 @@ Planned address: <https://agri.divergences.xyz> (GitHub Pages).
 
 A tab bar at the top with four tabs:
 
-- **Outils et machines** (`#outils`): a glossary of **27 tools and machines**
-  (29 cards, because the grelinette and the bêche each belong to two
-  categories), grouped into four categories:
-  - **Travail du sol** (13): sous-soleuse, décompacteur, fissurateur,
-    grelinette, rotavator, bêche, herse, épierreuse, rouleau, déchaumeur,
-    rotative, charrue, soc.
+- **Outils et machines** (`#outils`): a glossary of **30 tools and machines**,
+  each filed in a single category so that no tool appears twice, grouped into
+  four categories:
+  - **Travail du sol** (12): sous-soleuse, décompacteur, fissurateur,
+    rotavator, herse, épierreuse, rouleau, déchaumeur, rotative, charrue,
+    soc, chisel.
   - **Broyage et fauche** (3): broyeur de végétaux, gyrobroyeur, tronçonneuse.
-  - **Outils à main** (8): grelinette, râteau (Harke/Rechen), tournevis,
-    bêche, scie à onglet, équerre, visseuse, griffe (Handgrubber).
+  - **Outils à main** (10): grelinette, râteau (Harke/Rechen), tournevis,
+    bêche, scie à onglet, équerre, visseuse, griffe (Handgrubber), binette,
+    sarclette.
   - **Irrigation et eau** (5): goutte-à-goutte, vanne électrique, borne
     d’irrigation, forage, nappe phréatique.
 
@@ -37,7 +38,8 @@ A tab bar at the top with four tabs:
 - **Engrais verts** (`#engraisverts`): 12 green manures and service plants —
   phacélie, vesce commune, vesce velue, consoude, tournesol, topinambour,
   raifort, ray-grass, moutarde blanche, seigle, sarrasin, trèfle incarnat.
-  Each card has its own SVG, the three terms **FR / DE / EN**, the family, the
+  Each card has a credited photo (Wikimedia Commons, see *Source credits*),
+  the three terms **FR / DE / EN**, the family, the
   C/N ratio, the nitrogen behaviour, the sowing window and a short chemistry
   text. The sunflower (*Helianthus annuus*) and the Jerusalem artichoke
   (*Helianthus tuberosus*) are kept as two distinct entries of the same genus.
@@ -98,7 +100,10 @@ Everything is data-driven. Add an object to `site/data/glossary.js` (or
 Then add the drawing to `site/drawings/tools.js` and, if the source is new,
 add it to `site/data/sources.js` and to the tab’s `SOURCE_ORDER`. No rendering
 code changes. `npm test` checks that every entry has three terms, both
-explanations, a drawing and a listed source.
+explanations, a drawing and a listed source. For the green-manure tab, add a
+`photo` block instead of a drawing: the file in `site/img/engraisverts/`, a
+credit source id (author, license, source page) and a caption in French and
+English.
 
 ## URLs
 
@@ -152,16 +157,19 @@ npm i && npm run e2e   # browser checks with Playwright, BASE=http://localhost:9
   citation in a sketch points to a source number that exists, and every
   listed source is cited.
 - `tests/engraisverts.test.mjs`: every green manure has its three terms, a
-  scientific name, a family, a hand-drawn SVG, both portraits, both chemistry
-  texts and a listed source; ids and service keys are valid; the sunflower and
-  the Jerusalem artichoke remain two distinct *Helianthus* entries.
+  scientific name, a family, a credited photo whose file exists, both
+  portraits, both chemistry texts and a listed source; ids and service keys
+  are valid; the sunflower and the Jerusalem artichoke remain two distinct
+  *Helianthus* entries.
 - `tests/router.test.mjs`: parsing and writing the hash, default sections,
   fallbacks for unknown routes and citation hashes.
 - `scripts/e2e.mjs`: screenshots of the four tabs (desktop and phone, light
   and dark, French and English, into `/tmp/agri-shots`); the tab bar and hash
-  routing; three terms and a source on every glossary card; the twelve
-  sketches and their legends; citations; language and theme switches. Fails on
-  any console error or warning or any horizontal overflow.
+  routing; three terms and a source on every glossary card, and no tool card
+  duplicated across categories; the green-manure photos, their credits and
+  their loading; the thirteen sketches and their legends; citations; language
+  and theme switches. Fails on any console error or warning or any horizontal
+  overflow.
 
 ## Layout
 
@@ -181,8 +189,8 @@ site/
   data/sources.js         every source, by id
   drawings/tools.js       one hand-drawn SVG per tool
   drawings/techniques.js  one hand-drawn SVG per technique
-  drawings/engraisverts.js one hand-drawn SVG per green manure
   drawings/sketches.js    the twelve large drawings
+  img/engraisverts/       the credited photos of the green manures
   tabs/glossary.js        renders the glossary
   tabs/techniques.js      renders the techniques
   tabs/engraisverts.js    renders the green manures
@@ -203,13 +211,15 @@ policy (`deploy/default.conf.template`), listening on `$PORT` (default 8080).
 
 ## Sources and respect
 
-Texts and drawings are original; no external images are used. Facts come from
-the documents listed at the bottom of each tab: French and German Wikipedia
-pages, the AFNOR catalogue entry for EN 14267 (irrigation hydrants), and one
-trade article on decompactors. Numbers were copied as published (50 cm for
-subsoiling, 25–45 cm for a decompactor, 1–5 cm and three to four weeks for a
-stale seedbed, 40–45 °C then 60–70 °C for compost, one bar and up to 30% water
-saving for drip irrigation).
+Texts and drawings are original. The green-manure photos are third-party
+images from Wikimedia Commons, credited with author, license and source page
+in the tab’s source list; each was reduced in size for the web. Facts come
+from the documents listed at the bottom of each tab: French and German
+Wikipedia pages, the AFNOR catalogue entry for EN 14267 (irrigation hydrants),
+and one trade article on decompactors. Numbers were copied as published (50 cm
+for subsoiling, 25–45 cm for a decompactor, 1–5 cm and three to four weeks for
+a stale seedbed, 40–45 °C then 60–70 °C for compost, one bar and up to 30%
+water saving for drip irrigation).
 
 German and English equivalents marked with `?`:
 
@@ -229,13 +239,19 @@ German and English equivalents marked with `?`:
   stubble-specific work is `Stoppelbearbeitung`; check it against the machine).
 - **Faux semis** — DE `Falsches Saatbett` (descriptive translation; check
   regional usage).
+- **Sarclette** — DE `Hacke` and EN `hoe` (the general words for a hoe; no
+  dedicated equivalent was found in the sources consulted).
 
 The râteau card points out that **Harke** and **Rechen** are synonyms in
-German. The grelinette is written once and shown in two categories.
+German. Each tool is filed in a single category, so no tool appears twice on
+the page.
 
 Colours are checked for contrast in both themes; the SVG palette (steel,
 wood, leaf, soil, water) has dark-theme variants.
 
 ## Source credits
 
-The documentary sources are linked from the tool. No third-party image is included.
+The documentary sources are linked from the tool. The green-manure photos are
+Wikimedia Commons files under CC BY / CC BY-SA licenses, credited with author,
+license, license URL and source page in the engrais verts source list; the
+images were reduced in size for the web.

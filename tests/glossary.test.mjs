@@ -66,17 +66,25 @@ test('every entry has a hand-drawn SVG', () => {
   }
 });
 
-test('the four categories have the expected entries', () => {
+test('the four categories have the expected entries, one category per entry', () => {
   const count = (id) => ENTRIES.filter((e) => e.categories.includes(id)).length;
-  assert.equal(count('sol'), 14);
+  assert.equal(count('sol'), 12);
   assert.equal(count('broyage'), 3);
-  assert.equal(count('main'), 8);
+  assert.equal(count('main'), 10);
   assert.equal(count('eau'), 5);
-  // The grelinette and the bêche are each both a soil tool and a hand tool, written once.
+  // No tool is duplicated across categories: each entry is filed exactly once.
+  for (const e of ENTRIES) {
+    assert.equal(e.categories.length, 1, `${e.id}: filed in ${e.categories.length} categories`);
+  }
   const grelinette = ENTRIES.filter((e) => e.id === 'grelinette');
   assert.equal(grelinette.length, 1);
-  assert.deepEqual(grelinette[0].categories.sort(), ['main', 'sol']);
+  assert.deepEqual(grelinette[0].categories, ['main']);
   const beche = ENTRIES.filter((e) => e.id === 'beche');
   assert.equal(beche.length, 1);
-  assert.deepEqual(beche[0].categories.sort(), ['main', 'sol']);
+  assert.deepEqual(beche[0].categories, ['main']);
+  for (const id of ['binette', 'sarclette']) {
+    const entry = ENTRIES.filter((e) => e.id === id);
+    assert.equal(entry.length, 1, `missing entry ${id}`);
+    assert.deepEqual(entry[0].categories, ['main']);
+  }
 });

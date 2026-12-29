@@ -1,7 +1,9 @@
 // The plants behind the « Engrais verts » tab.
 //
 // Same shape as the glossary, with a few agronomic fields:
-//   id, term {fr, de, en}, scientific, family {fr, en}, drawing
+//   id, term {fr, de, en}, scientific, family {fr, en}, photo
+//   photo         { file, credit, cap {fr, en} }: the credited photo on the card,
+//                 file in site/img/engraisverts/, credit a source id below
 //   cn            the C/N ratio, as a short string (omit when not documented)
 //   nitrogen      what the plant does with nitrogen (fixes / catches / none)
 //   sowing        when and how it is installed
@@ -33,7 +35,11 @@ export const PLANTS = [
     term: { fr: 'Phacélie', de: 'Rainfarn-Phazelie', en: 'Phacelia' },
     scientific: 'Phacelia tanacetifolia',
     family: { fr: 'Boraginacées', en: 'Boraginaceae' },
-    drawing: 'ev-phacelie',
+    photo: {
+      file: 'phacelie.jpg',
+      credit: 'photo-phacelie',
+      cap: { fr: 'Phacélie en fleurs dans un champ.', en: 'Phacelia in flower in a field.' },
+    },
     cn: '10–15',
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Avril à août', en: 'April to August' },
@@ -53,7 +59,11 @@ export const PLANTS = [
     term: { fr: 'Vesce commune', de: 'Futterwicke', en: 'Common vetch' },
     scientific: 'Vicia sativa',
     family: { fr: 'Fabacées (légumineuses)', en: 'Fabaceae (legumes)' },
-    drawing: 'ev-vesce-commune',
+    photo: {
+      file: 'vesce-commune.jpg',
+      credit: 'photo-vesce-commune',
+      cap: { fr: 'Fleurs de la vesce commune.', en: 'Flowers of common vetch.' },
+    },
     cn: '10–15',
     nitrogen: { fr: 'Fixe 50–100 lb N/acre', en: 'Fixes 50–100 lb N/acre' },
     sowing: { fr: 'Printemps, ou automne en climat doux', en: 'Spring, or autumn in mild climates' },
@@ -73,7 +83,11 @@ export const PLANTS = [
     term: { fr: 'Vesce velue', de: 'Zottige Wicke', en: 'Hairy vetch' },
     scientific: 'Vicia villosa',
     family: { fr: 'Fabacées (légumineuses)', en: 'Fabaceae (legumes)' },
-    drawing: 'ev-vesce-velue',
+    photo: {
+      file: 'vesce-velue.jpg',
+      credit: 'photo-vesce-velue',
+      cap: { fr: 'Épis de fleurs de la vesce velue.', en: 'Flower spikes of hairy vetch.' },
+    },
     cn: '8–15',
     nitrogen: { fr: 'Fixe 90–200 lb N/acre', en: 'Fixes 90–200 lb N/acre' },
     sowing: { fr: '30–45 jours avant les gelées', en: '30–45 days before killing frost' },
@@ -93,7 +107,11 @@ export const PLANTS = [
     term: { fr: 'Consoude', de: 'Echter Beinwell', en: 'Common comfrey' },
     scientific: 'Symphytum officinale',
     family: { fr: 'Boraginacées', en: 'Boraginaceae' },
-    drawing: 'ev-consoude',
+    photo: {
+      file: 'consoude.jpg',
+      credit: 'photo-consoude',
+      cap: { fr: 'Consoude en fleurs au bord de l’eau.', en: 'Comfrey in flower by the water.' },
+    },
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Plantation de rhizomes', en: 'Rhizome planting' },
     services: ['mineraux', 'biomasse', 'couvert'],
@@ -116,7 +134,11 @@ export const PLANTS = [
     term: { fr: 'Tournesol', de: 'Sonnenblume', en: 'Sunflower' },
     scientific: 'Helianthus annuus',
     family: { fr: 'Astéracées', en: 'Asteraceae' },
-    drawing: 'ev-tournesol',
+    photo: {
+      file: 'tournesol.jpg',
+      credit: 'photo-tournesol',
+      cap: { fr: 'Champ de tournesols en fleurs.', en: 'A field of sunflowers in flower.' },
+    },
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Après les gelées, en été', en: 'After last frost, summer' },
     services: ['structure', 'adventices', 'biomasse', 'pollinisateurs'],
@@ -139,7 +161,11 @@ export const PLANTS = [
     term: { fr: 'Topinambour (hélianthe tubéreux)', de: 'Topinambur', en: 'Jerusalem artichoke' },
     scientific: 'Helianthus tuberosus',
     family: { fr: 'Astéracées', en: 'Asteraceae' },
-    drawing: 'ev-topinambour',
+    photo: {
+      file: 'topinambour.jpg',
+      credit: 'photo-topinambour',
+      cap: { fr: 'Fleurs jaunes du topinambour.', en: 'Yellow flowers of the Jerusalem artichoke.' },
+    },
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Plantation de tubercules', en: 'Tuber planting' },
     services: ['biomasse', 'adventices', 'structure'],
@@ -162,7 +188,11 @@ export const PLANTS = [
     term: { fr: 'Raifort', de: 'Meerrettich', en: 'Horseradish' },
     scientific: 'Armoracia rusticana',
     family: { fr: 'Brassicacées', en: 'Brassicaceae' },
-    drawing: 'ev-raifort',
+    photo: {
+      file: 'raifort.jpg',
+      credit: 'photo-raifort',
+      cap: { fr: 'Raifort : grandes feuilles et fleurs blanches.', en: 'Horseradish: large leaves and white flowers.' },
+    },
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Plantation de racines', en: 'Root planting' },
     services: ['biofumigation', 'structure'],
@@ -185,7 +215,11 @@ export const PLANTS = [
     term: { fr: 'Ray-grass', de: 'Weidelgras', en: 'Ryegrass' },
     scientific: 'Lolium spp.',
     family: { fr: 'Poacées (graminées)', en: 'Poaceae (grasses)' },
-    drawing: 'ev-ray-grass',
+    photo: {
+      file: 'ray-grass.jpg',
+      credit: 'photo-ray-grass',
+      cap: { fr: 'Pied de ray-grass vivace (Lolium perenne).', en: 'A perennial ryegrass plant (Lolium perenne).' },
+    },
     cn: '12–28',
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Automne ou printemps', en: 'Autumn or spring' },
@@ -205,7 +239,11 @@ export const PLANTS = [
     term: { fr: 'Moutarde blanche', de: 'Weißer Senf', en: 'White mustard' },
     scientific: 'Sinapis alba',
     family: { fr: 'Brassicacées', en: 'Brassicaceae' },
-    drawing: 'ev-moutarde-blanche',
+    photo: {
+      file: 'moutarde-blanche.jpg',
+      credit: 'photo-moutarde-blanche',
+      cap: { fr: 'Champ de moutarde blanche en fleurs.', en: 'A field of white mustard in flower.' },
+    },
     cn: '15–20',
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Printemps ou fin d’été', en: 'Spring or late summer' },
@@ -225,7 +263,11 @@ export const PLANTS = [
     term: { fr: 'Seigle', de: 'Roggen', en: 'Rye' },
     scientific: 'Secale cereale',
     family: { fr: 'Poacées (graminées)', en: 'Poaceae (grasses)' },
-    drawing: 'ev-seigle',
+    photo: {
+      file: 'seigle.jpg',
+      credit: 'photo-seigle',
+      cap: { fr: 'Champ de seigle mûr.', en: 'A field of ripe rye.' },
+    },
     cn: '26–37',
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Automne', en: 'Autumn' },
@@ -245,7 +287,11 @@ export const PLANTS = [
     term: { fr: 'Sarrasin', de: 'Buchweizen', en: 'Buckwheat' },
     scientific: 'Fagopyrum esculentum',
     family: { fr: 'Polygonacées', en: 'Polygonaceae' },
-    drawing: 'ev-sarrasin',
+    photo: {
+      file: 'sarrasin.jpg',
+      credit: 'photo-sarrasin',
+      cap: { fr: 'Fleurs et feuille de sarrasin.', en: 'Flowers and leaf of buckwheat.' },
+    },
     cn: '≈ 30',
     nitrogen: { fr: 'Aucune fixation', en: 'No fixation' },
     sowing: { fr: 'Été', en: 'Summer' },
@@ -265,7 +311,11 @@ export const PLANTS = [
     term: { fr: 'Trèfle incarnat', de: 'Inkarnatklee', en: 'Crimson clover' },
     scientific: 'Trifolium incarnatum',
     family: { fr: 'Fabacées (légumineuses)', en: 'Fabaceae (legumes)' },
-    drawing: 'ev-trefle-incarnat',
+    photo: {
+      file: 'trefle-incarnat.jpg',
+      credit: 'photo-trefle-incarnat',
+      cap: { fr: 'Fleurs rouge cramoisi du trèfle incarnat.', en: 'Crimson flower heads of crimson clover.' },
+    },
     cn: '11–16',
     nitrogen: { fr: 'Fixe 70–130 lb N/acre', en: 'Fixes 70–130 lb N/acre' },
     sowing: { fr: 'Fin d’été ou automne', en: 'Late summer or autumn' },
@@ -308,4 +358,17 @@ export const EV_SOURCE_ORDER = [
   'wiki-buckwheat',
   'saadat-buckwheat',
   'wiki-crimson-clover',
+  // Photo credits, appended last so the citation numbers above stay stable.
+  'photo-phacelie',
+  'photo-vesce-commune',
+  'photo-vesce-velue',
+  'photo-consoude',
+  'photo-tournesol',
+  'photo-topinambour',
+  'photo-raifort',
+  'photo-ray-grass',
+  'photo-moutarde-blanche',
+  'photo-seigle',
+  'photo-sarrasin',
+  'photo-trefle-incarnat',
 ];

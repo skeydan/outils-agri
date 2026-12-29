@@ -61,7 +61,9 @@ for (const device of Object.keys(devices)) {
       ok(await page.isVisible('[data-tab-panel="outils"]') && !(await page.isVisible('[data-tab-panel="techniques"]')), `${tag} only the glossary panel`);
       ok(await page.locator('#tab-outils .entry').count() === 30, `${tag} 30 glossary cards`);
       ok(await page.locator('#tab-outils .entry .term').count() === 30 * 3, `${tag} three terms per card`);
-      ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 29, `${tag} a source on every card`);
+      ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 30, `${tag} a source on every card`);
+      const cardIds = await page.evaluate(() => [...document.querySelectorAll('#tab-outils .entry')].map((n) => n.id));
+      ok(new Set(cardIds).size === cardIds.length, `${tag} no tool card duplicated across categories`);
       ok(await page.isVisible('#sources-outils'), `${tag} source list at the bottom`);
       let overflow = await overflowOf(page);
       ok(overflow <= 0, `${tag} glossary: horizontal overflow ${overflow}px`);
@@ -80,7 +82,22 @@ for (const device of Object.keys(devices)) {
       await route(page, 'engraisverts/main');
       ok(await page.locator('#tab-engraisverts .entry').count() === 12, `${tag} 12 green manures`);
       ok(await page.locator('#tab-engraisverts .entry .term').count() === 12 * 3, `${tag} three terms per plant`);
-      ok(await page.locator('#tab-engraisverts .entry svg').count() === 12, `${tag} one SVG per plant`);
+      ok(await page.locator('#tab-engraisverts .entry img').count() === 12, `${tag} one photo per plant`);
+      ok(await page.locator('#tab-engraisverts .ev-photo figcaption a.src').count() === 12, `${tag} a photo credit on every card`);
+      // Scroll through the page so every lazy photo enters the viewport.
+      await page.evaluate(async () => {
+        const step = window.innerHeight * 0.8;
+        for (let y = 0; y < document.body.scrollHeight; y += step) {
+          window.scrollTo(0, y);
+          await new Promise((r) => setTimeout(r, 60));
+        }
+        window.scrollTo(0, document.body.scrollHeight);
+      });
+      await page.waitForTimeout(600);
+      const photosLoaded = await page.evaluate(() => [...document.querySelectorAll('#tab-engraisverts .entry img')]
+        .every((im) => im.complete && im.naturalWidth > 0));
+      ok(photosLoaded, `${tag} all photos loaded`);
+      await page.evaluate(() => window.scrollTo(0, 0));
       ok(await page.isVisible('#sources-engraisverts'), `${tag} green-manure source list`);
       ok(await page.isVisible('[data-tab-panel="engraisverts"]') && !(await page.isVisible('[data-tab-panel="techniques"]')), `${tag} only the green-manure panel`);
       overflow = await overflowOf(page);

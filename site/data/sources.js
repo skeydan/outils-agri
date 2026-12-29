@@ -446,4 +446,91 @@ export const SOURCES = {
     url: 'https://www.agrobio-bretagne.org/voy_content/uploads/2021/12/FicheFL24_kiwi.pdf',
     note: 'Palissage du kiwi : T-bar (5 m entre rangs, 3–5 m sur le rang) et pergola (généralement 6 × 6 m).',
   },
+  'wiki-binage': {
+    title: 'Wikipédia (fr), « Binage »',
+    url: 'https://fr.wikipedia.org/wiki/Binage',
+    note: 'Binage : ameublir la couche superficielle du sol autour des plantes cultivées ; sarclage lorsque l’on bine pour désherber. La binette : lame métallique et manche formant un angle aigu, lame d’environ 15 cm à affûter régulièrement, manche de 1 à 1,20 m. Outils manuels du binage : houe, serfouette, binette.',
+  },
+  'wiki-hacke': {
+    title: 'Wikipédia (de), « Hacke (Werkzeug) »',
+    url: 'https://de.wikipedia.org/wiki/Hacke_(Werkzeug)',
+    note: 'Hacke : Handwerkzeug qui sert notamment à ameublir et détacher le sol (Bodenbearbeitung, Lockerung und Lösen des Bodens) ; nombreuses formes et variantes.',
+  },
+  'wiki-hoe': {
+    title: 'Wikipédia (en), « Hoe (tool) »',
+    url: 'https://en.wikipedia.org/wiki/Hoe_(tool)',
+    note: 'Hoe : ancient and versatile agricultural and horticultural hand tool used to shape soil, remove weeds, clear soil and harvest root crops.',
+  },
+  'wikt-sarclette': {
+    title: 'Wiktionnaire (fr), « sarclette »',
+    url: 'https://fr.wiktionary.org/wiki/sarclette',
+    note: 'sarclette (jardinage), féminin : instrument servant à sarcler ; variante sarclète ; citations d’emplois variés (creuser des sillons, désherber, sarcler des rangs espacés ou resserrés — « Un potager pour les nuls », 2012 ; George Sand, 1847).',
+  },
+  'wiki-sarcloir': {
+    title: 'Wikipédia (fr), « Sarcloir »',
+    url: 'https://fr.wikipedia.org/wiki/Sarcloir',
+    note: 'Sarcloir (vers lequel « sarclette » redirige) : outil de jardinage qui arrache les plantes spontanées sans retourner la terre ; constitué d’un manche au bout duquel se trouvent généralement trois griffes de métal qui grattent la terre en surface.',
+  },
+  // Photos of the green-manure cards: Wikimedia Commons files, credited with
+  // author, license and license URL; each image was reduced in size for the web.
+  'photo-phacelie': {
+    title: 'Photo : phacélie en fleurs — Puusterke, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Am_Rande_des_Oldhorster_Moores_02.jpg',
+    note: 'Fichier « Am Rande des Oldhorster Moores 02 ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-vesce-commune': {
+    title: 'Photo : fleurs de vesce commune — Antony-22, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Flowers_of_Four_Mile_Run_April_2021o.jpg',
+    note: 'Fichier « Flowers of Four Mile Run April 2021o ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-vesce-velue': {
+    title: 'Photo : épis de fleurs de vesce velue — Antony-22, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Flowers_of_Four_Mile_Run_May_2021g.jpg',
+    note: 'Fichier « Flowers of Four Mile Run May 2021g ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-consoude': {
+    title: 'Photo : consoude en fleurs — Agnieszka Kwiecień (Nova), CC BY 2.5, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Symphytum_officinale_01.jpg',
+    note: 'Fichier « Symphytum officinale 01 ». Licence CC BY 2.5 : creativecommons.org/licenses/by/2.5. Image réduite pour le web.',
+  },
+  'photo-tournesol': {
+    title: 'Photo : champ de tournesols — Andreas Eichler, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:2017.07.18.-01-Ahrensdorf_Rietz-Neuendorf--Sonnenblumenfeld.jpg',
+    note: 'Fichier « 2017.07.18.-01-Ahrensdorf Rietz-Neuendorf--Sonnenblumenfeld ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-topinambour': {
+    title: 'Photo : fleurs de topinambour — Dalgial, CC BY 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Helianthus_tuberosus_2.JPG',
+    note: 'Fichier « Helianthus tuberosus 2 ». Licence CC BY 3.0 : creativecommons.org/licenses/by/3.0. Image réduite pour le web.',
+  },
+  'photo-raifort': {
+    title: 'Photo : raifort, feuilles et fleurs — Krzysztof Ziarnek (Kenraiz), CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Armoracia_rusticana_kz04.jpg',
+    note: 'Fichier « Armoracia rusticana kz04 ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-ray-grass': {
+    title: 'Photo : pied de ray-grass vivace (Lolium perenne) — Rasbak, CC BY-SA 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Engels_raaigras_(Lolium_perenne).jpg',
+    note: 'Fichier « Engels raaigras (Lolium perenne) ». Licence CC BY-SA 3.0 : creativecommons.org/licenses/by-sa/3.0. Image réduite pour le web.',
+  },
+  'photo-moutarde-blanche': {
+    title: 'Photo : champ de moutarde blanche en fleurs — Tsungam, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Horn-Bad_Meinberg_-_2026-10-04_-_Senf%2BGalgenberg_(DSC01676).jpg',
+    note: 'Fichier « Horn-Bad Meinberg - 2026-10-04 - Senf+Galgenberg (DSC01676) ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-seigle': {
+    title: 'Photo : champ de seigle mûr — Øyvind Holmstad, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Rug%C3%A5ker.jpg',
+    note: 'Fichier « Rugåker ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-sarrasin': {
+    title: 'Photo : fleurs et feuille de sarrasin — Vinayaraj, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Fagopyrum_esculentum_-_Buckwheat_at_Thimphu_during_LGFC_-_Bhutan_2019_(5).jpg',
+    note: 'Fichier « Fagopyrum esculentum - Buckwheat at Thimphu during LGFC - Bhutan 2019 (5) ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
+  'photo-trefle-incarnat': {
+    title: 'Photo : fleurs du trèfle incarnat — Derzno, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:2019_Blutklee_01.jpg',
+    note: 'Fichier « 2019 Blutklee 01 ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
+  },
 };

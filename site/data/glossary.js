@@ -7,8 +7,8 @@
 // in `unsure`; they are shown with a « ? » and a tooltip.
 //
 // `alt` holds a second accepted term. `note` is a short remark shown under the
-// explanation. An entry may belong to several categories (the grelinette is
-// both a soil tool and a hand tool), but it is written once.
+// explanation. Each entry is filed in a single category, so that no tool
+// appears twice on the page.
 
 export const CATEGORIES = [
   { id: 'sol', title: { fr: 'Travail du sol', en: 'Soil working' } },
@@ -64,15 +64,11 @@ export const ENTRIES = [
     term: { fr: 'Grelinette', de: 'Breitgabel', en: 'Broadfork' },
     alt: { fr: 'biobêche, aérofourche', de: 'Grabgabel' },
     unsure: ['de'],
-    categories: ['sol', 'main'],
+    categories: ['main'],
     drawing: 'grelinette',
     body: {
       fr: 'Fourche à main de 3 à 5 dents courbes, à deux manches latéraux. On l’enfonce verticalement, puis on tire les manches vers soi pour soulever et émietter la terre sans la retourner. Inventée par André Grelin, elle est brevetée en 1964. On l’utilise au jardin et en maraîchage pour préparer une planche sans bêcher.',
       en: 'A hand fork with 3 to 5 curved tines and two side handles. Push it in vertically, then pull the handles towards you to lift and crumble the soil without turning it over. Invented by André Grelin, patented in 1964. Used in gardens and market gardens to prepare a bed without digging.',
-    },
-    note: {
-      fr: 'Le même outil figure aussi dans « Outils à main » : il sert aux deux usages.',
-      en: 'The same tool also appears under “Hand tools”: it serves both uses.',
     },
     sources: ['wiki-grelinette', 'wiki-broadfork'],
   },
@@ -213,7 +209,7 @@ export const ENTRIES = [
   {
     id: 'beche',
     term: { fr: 'Bêche', de: 'Spaten', en: 'Spade' },
-    categories: ['sol', 'main'],
+    categories: ['main'],
     drawing: 'beche',
     body: {
       fr: 'Outil à main pour creuser et retourner la terre : une lame plate en acier au bout d’un manche, que l’on enfonce avec le pied puis bascule. À la différence de la pelle, qui déplace de la matière, la bêche découpe et retourne le sol sur place. Elle sert à préparer une planche, un trou de plantation ou à incorporer du compost.',
@@ -273,6 +269,38 @@ export const ENTRIES = [
       en: 'A hand tool with a short handle and three to five curved metal prongs, modelled on a hen’s foot. Drawn across the soil surface, it loosens the top layer, scratches and pulls up young weeds on small areas (beds, borders) without turning the earth. The long-handled version, the manure fork (German Krail), turns compost and dung.',
     },
     sources: ['wiki-handgrubber', 'wiki-griffe', 'wiki-krail'],
+  },
+  {
+    id: 'binette',
+    term: { fr: 'Binette', de: 'Hacke', en: 'Hoe' },
+    categories: ['main'],
+    drawing: 'binette',
+    body: {
+      fr: 'Outil à main formé d’une lame métallique et d’un manche qui font un angle aigu, utilisé pour biner et sarcler. Le binage ameublit la couche superficielle du sol autour des plantes cultivées ; lorsque l’on bine pour désherber, on parle de sarclage. La lame mesure environ 15 cm et doit être affûtée régulièrement pour bien pénétrer dans le sol ; le manche mesure de 1 à 1,20 m. En allemand, on dit Hacke, un outil à main qui ameublit et détache le sol ; en anglais, hoe.',
+      en: 'A hand tool made of a metal blade and a handle set at an acute angle, used for hoeing and weeding. Hoeing loosens the surface layer of the soil around the cultivated plants; hoeing done to remove weeds is called sarclage (weeding). The blade is about 15 cm long and needs regular sharpening to penetrate the soil well; the handle is 1 to 1.20 m long. German says Hacke, a hand tool that loosens and breaks up the soil; English says hoe.',
+    },
+    note: {
+      fr: 'À ne pas confondre avec la sarclette (sarcloir), qui gratte la surface avec des griffes.',
+      en: 'Not to be confused with the sarclette (sarcloir), which scratches the surface with prongs.',
+    },
+    sources: ['wiki-binage', 'wiki-hacke', 'wiki-hoe'],
+  },
+  {
+    id: 'sarclette',
+    term: { fr: 'Sarclette', de: 'Hacke', en: 'hoe' },
+    alt: { fr: 'sarclète, sarcloir' },
+    unsure: ['de', 'en'],
+    categories: ['main'],
+    drawing: 'sarclette',
+    body: {
+      fr: 'Instrument servant à sarcler, c’est-à-dire à arracher les plantes spontanées sans retourner la terre. Wikipédia fait rediriger le mot « sarclette » vers « sarcloir » : un manche au bout duquel se trouvent généralement trois griffes de métal, qui grattent la terre en surface. Le Wiktionnaire donne le mot au féminin, avec la variante sarclète, et cite des emplois variés : creuser des sillons, désherber, sarcler des rangs espacés ou resserrés.',
+      en: 'A tool used for sarclage, that is, pulling up spontaneous plants (weeds) without turning the soil. Wikipedia redirects the word “sarclette” to “sarcloir”: a handle with usually three metal prongs at its end, which scratch the surface of the soil. The Wiktionary gives the word as feminine, with the variant sarclète, and quotes varied uses: digging furrows, weeding, hoeing rows spaced wide or narrow.',
+    },
+    note: {
+      fr: 'Pas d’équivalent allemand ou anglais dédié trouvé dans les sources consultées : Hacke et hoe sont les termes généraux de la houe, donnés ici comme à vérifier. La forme à trois griffes décrite par Wikipédia recouvre une partie de la griffe de jardin (Handgrubber).',
+      en: 'No dedicated German or English equivalent was found in the sources consulted: Hacke and hoe are the general words for a hoe, given here as still to be checked. The three-pronged form described by Wikipedia overlaps part of the hand cultivator (Handgrubber).',
+    },
+    sources: ['wikt-sarclette', 'wiki-sarcloir'],
   },
   {
     id: 'herse',
@@ -442,4 +470,9 @@ export const SOURCE_ORDER = [
   'wiki-soc',
   'wiki-versoir',
   'wiki-araire',
+  'wiki-binage',
+  'wiki-hacke',
+  'wiki-hoe',
+  'wikt-sarclette',
+  'wiki-sarcloir',
 ];

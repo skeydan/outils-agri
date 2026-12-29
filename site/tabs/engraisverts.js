@@ -1,9 +1,9 @@
 // Tab « Engrais verts » : one card per plant, from data/engraisverts.js.
 // Same rendering pattern as the glossary, with a small agronomic portrait
 // (C/N, nitrogen, sowing) and the chemistry that drives the cover.
+// Each card shows a credited photo (Wikimedia Commons) instead of a drawing.
 
 import { PLANTS, SERVICES, EV_SOURCE_ORDER } from '../data/engraisverts.js';
-import { GREEN_MANURE_DRAWINGS } from '../drawings/engraisverts.js';
 import { h } from '../assets/ui.js';
 import { lang, onLangChange } from '../assets/site.js';
 import { sourceNumbers, citeHtml, termBlock, sourceList, entrySources } from './common.js';
@@ -29,6 +29,7 @@ export const STR = {
   'ev.character': { en: 'Portrait', fr: 'Portrait', de: 'Porträt' },
   'ev.chemistry': { en: 'Chemistry', fr: 'Chimie', de: 'Chemie' },
   'ev.source': { en: 'Source', fr: 'Source', de: 'Quelle' },
+  'ev.photo': { en: 'Photo', fr: 'Photo', de: 'Foto' },
   'ev.sources': { en: 'Sources of this tab', fr: 'Sources de cet onglet', de: 'Quellen dieses Tabs' },
   'ev.unsure': { en: 'Equivalent to be checked', fr: 'Équivalent à vérifier', de: 'Zu prüfende Entsprechung' },
   'ev.noteLabel': { en: 'Note', fr: 'À noter', de: 'Hinweis' },
@@ -63,8 +64,14 @@ function serviceList(ids) {
 }
 
 function card(plant) {
-  const art = h('figure', { class: 'entry-art' });
-  art.innerHTML = GREEN_MANURE_DRAWINGS[plant.drawing] ?? '';
+  const cap = plant.photo.cap[lang()] ?? plant.photo.cap.fr;
+  const creditNum = nums.byId.get(plant.photo.credit);
+  const art = h('figure', { class: 'entry-art ev-photo' },
+    h('img', { src: `img/engraisverts/${plant.photo.file}`, alt: cap, loading: 'lazy' }),
+    h('figcaption', {},
+      `${cap} — ${t('ev.photo')} `,
+      h('a', { class: 'src', href: `#src-engraisverts-${plant.photo.credit}` }, `[${creditNum}]`)),
+  );
   const el = h('article', { class: 'card entry ev-entry', id: `ev-${plant.id}` },
     art,
     h('h2', {}, plant.term.fr),

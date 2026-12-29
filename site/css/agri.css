@@ -94,6 +94,7 @@ h1 { margin-top: 10px; }
   margin: 0; background: var(--surface-2); border-radius: 10px; padding: 8px;
 }
 .entry-art svg { width: 100%; height: auto; display: block; }
+.entry-art img { width: 100%; height: auto; display: block; border-radius: 6px; }
 .entry-body { margin: 0; font-size: 0.95rem; }
 .entry-src { margin: 0; }
 .entry .note { margin: 0; }
@@ -101,6 +102,8 @@ h1 { margin-top: 10px; }
 
 /* Green manures --------------------------------------------------------- */
 .ev-cards { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.ev-photo figcaption { font-size: 0.78rem; color: var(--ink-2); margin-top: 6px; line-height: 1.4; }
+.ev-photo figcaption .src { white-space: nowrap; }
 .ev-entry { gap: 9px; }
 .ev-entry h2 { font-size: 1.12rem; }
 .ev-entry .scientific { margin: -4px 0 0; font-style: italic; color: var(--ink-2); font-size: 0.88rem; }

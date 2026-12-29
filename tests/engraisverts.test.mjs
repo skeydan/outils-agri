@@ -1,12 +1,12 @@
 // The green-manure data: every plant must be complete (three terms,
-// scientific name, family, drawing, both portraits, a chemistry text and at
-// least one listed source), ids and service keys are valid, and the sunflower
-// and the Jerusalem artichoke stay two distinct entries of Helianthus.
+// scientific name, family, credited photo, both portraits, a chemistry text
+// and at least one listed source), ids and service keys are valid, and the
+// sunflower and the Jerusalem artichoke stay two distinct entries of Helianthus.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { PLANTS, SERVICES, EV_SOURCE_ORDER } from '../site/data/engraisverts.js';
 import { SOURCES } from '../site/data/sources.js';
-import { GREEN_MANURE_DRAWINGS } from '../site/drawings/engraisverts.js';
 
 const serviceIds = new Set(SERVICES.map((s) => s.id));
 const listed = new Set(EV_SOURCE_ORDER);
@@ -47,15 +47,16 @@ test('ids and scientific names are unique; service keys are known', () => {
   }
 });
 
-test('every plant has a hand-drawn SVG', () => {
-  const keys = new Set();
+test('every plant has a credited photo, and the file exists', () => {
   for (const p of PLANTS) {
-    const svg = GREEN_MANURE_DRAWINGS[p.drawing];
-    assert.equal(typeof svg, 'string', `${p.id}: no drawing for ${p.drawing}`);
-    assert.match(svg, /^<svg[\s>]/, `${p.id}: drawing is not an SVG`);
-    keys.add(p.drawing);
+    assert.ok(p.photo?.file?.trim(), `${p.id}: no photo file`);
+    assert.ok(p.photo?.credit, `${p.id}: no photo credit`);
+    assert.ok(SOURCES[p.photo.credit], `${p.id}: unknown credit source ${p.photo.credit}`);
+    assert.ok(listed.has(p.photo.credit), `${p.id}: credit missing from EV_SOURCE_ORDER`);
+    for (const code of ['fr', 'en']) assert.ok(p.photo?.cap?.[code]?.trim(), `${p.id}: cap.${code}`);
+    const path = new URL(`../site/img/engraisverts/${p.photo.file}`, import.meta.url);
+    assert.ok(existsSync(path), `${p.id}: missing image file ${p.photo.file}`);
   }
-  assert.ok(keys.size >= 8, `only ${keys.size} drawings`);
 });
 
 test('every plant has a source, and it is listed at the bottom', () => {
@@ -69,7 +70,10 @@ test('every plant has a source, and it is listed at the bottom', () => {
 });
 
 test('every listed source exists, is https, and is cited', () => {
-  const cited = new Set(PLANTS.flatMap((p) => p.sources));
+  const cited = new Set([
+    ...PLANTS.flatMap((p) => p.sources),
+    ...PLANTS.map((p) => p.photo?.credit).filter(Boolean),
+  ]);
   for (const id of EV_SOURCE_ORDER) {
     assert.ok(SOURCES[id], `SOURCES.${id} is missing`);
     assert.ok(cited.has(id), `source ${id} is listed but never cited`);

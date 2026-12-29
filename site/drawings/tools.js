@@ -340,6 +340,36 @@ export const TOOL_DRAWINGS = {
     <text x="80" y="116" class="lbl-s" text-anchor="middle">3 à 5 griffes · ameublit en surface</text>
   </svg>`,
 
+  binette: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="90" width="160" height="30" class="soil"/>
+    <rect x="0" y="90" width="160" height="5" class="soil-d"/>
+    <g class="s">
+      <path d="M36 16 l62 58" class="wood" stroke-width="6" stroke-linecap="round"/>
+      <path d="M98 74 l28 18 l-9 11 l-28 -18 z" class="metal"/>
+      <path d="M89 85 l28 18" class="metal-d" stroke-width="2"/>
+    </g>
+    <g class="s2">
+      <path d="M82 96 l-8 5"/><path d="M104 106 l-8 5"/>
+    </g>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">lame et manche en angle aigu</text>
+  </svg>`,
+
+  sarclette: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
+    <rect x="0" y="92" width="160" height="28" class="soil"/>
+    <rect x="0" y="92" width="160" height="5" class="soil-d"/>
+    <g class="s">
+      <path d="M36 16 l58 54" class="wood" stroke-width="6" stroke-linecap="round"/>
+      <path d="M88 66 l26 16 l-4 6 l-26 -16 z" class="metal"/>
+      <path d="M92 76 q-3 10 -5 18"/>
+      <path d="M100 82 q-1 10 -1 16"/>
+      <path d="M108 88 q1 8 2 12"/>
+    </g>
+    <g class="s2" stroke-dasharray="3 3">
+      <path d="M82 100 l-8 5"/><path d="M98 104 l-8 5"/><path d="M114 106 l-8 5"/>
+    </g>
+    <text x="80" y="116" class="lbl-s" text-anchor="middle">trois griffes · gratte la surface</text>
+  </svg>`,
+
   herse: `<svg viewBox="0 0 160 120" role="img" aria-hidden="true">
     <rect x="0" y="88" width="160" height="32" class="soil"/>
     <rect x="0" y="88" width="160" height="6" class="soil-d"/>
