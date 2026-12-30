@@ -1,14 +1,16 @@
 // The glossary behind the « Outils et machines » tab.
 //
 // Adding an entry: append an object below. It needs an id (unique), the three
-// terms (fr, de, en), one or more categories, a drawing key (see
-// drawings/tools.js), a French and an English explanation, and at least one
-// source id listed in SOURCES. Put the field names that still need checking
-// in `unsure`; they are shown with a « ? » and a tooltip.
+// terms (fr, de, en), one or more categories, either a `photo` block or a
+// drawing key (see drawings/tools.js), a French and an English explanation,
+// and at least one source id listed in SOURCES. Put the field names that still
+// need checking in `unsure`; they are shown with a « ? » and a tooltip.
 //
-// `alt` holds a second accepted term. `note` is a short remark shown under the
-// explanation. Each entry is filed in a single category, so that no tool
-// appears twice on the page.
+// `photo` holds { file, credit, cap: { fr, en } }: the file in img/outils, a
+// credit source id (author, license, Commons page) and a caption in both
+// languages. `alt` holds a second accepted term. `note` is a short remark
+// shown under the explanation. Each entry is filed in a single category, so
+// that no tool appears twice on the page.
 
 export const CATEGORIES = [
   { id: 'sol', title: { fr: 'Travail du sol', en: 'Soil working' } },
@@ -23,7 +25,11 @@ export const ENTRIES = [
     term: { fr: 'Sous-soleuse', de: 'Tiefenlockerer', en: 'Subsoiler' },
     alt: { de: 'Untergrundlockerer', en: 'ripper' },
     categories: ['sol'],
-    drawing: 'sous-soleuse',
+    photo: {
+      file: 'sous-soleuse.jpg',
+      credit: 'photo-outil-sous-soleuse',
+      cap: { fr: 'Sous-soleuse Evers à plusieurs dents.', en: 'An Evers subsoiler with several tines.' },
+    },
     body: {
       fr: 'Machine tractée à dents droites et puissantes. Elle descend à environ 50 cm, sous la couche labourée, et fend le sol sans le retourner. On l’utilise pour casser une semelle de labour ou une zone compactée, de préférence par temps sec. Elle demande beaucoup de puissance de traction.',
       en: 'A trailed machine with strong straight tines. It reaches about 50 cm, below the plough layer, and cracks the soil without turning it over. It is used to break a plough pan or deep compaction, preferably in dry weather, and needs a lot of pulling power.',
@@ -36,7 +42,11 @@ export const ENTRIES = [
     alt: { fr: 'ameublisseur, fissurateur, ripper', en: 'ripper, soil loosener' },
     unsure: ['de'],
     categories: ['sol'],
-    drawing: 'decompacteur',
+    photo: {
+      file: 'decompacteur.jpg',
+      credit: 'photo-outil-decompacteur',
+      cap: { fr: 'Décompacteur HE-VA Sub-Tiller.', en: 'An HE-VA Sub-Tiller decompactor.' },
+    },
     body: {
       fr: 'Un décompacteur ameublit le sol sur 25 à 45 cm, à la profondeur où s’est formée la semelle de labour. Ses dents sont moins profondes que celles d’une sous-soleuse. Les constructeurs emploient aussi ameublisseur, fissurateur ou ripper, avec des limites qui se recouvrent.',
       en: 'A decompactor loosens the soil to 25–45 cm, at the depth where a plough pan forms. Its tines go less deep than a subsoiler’s. Manufacturers also say loosener, fissurer or ripper, and the boundaries overlap.',
@@ -65,7 +75,11 @@ export const ENTRIES = [
     alt: { fr: 'biobêche, aérofourche', de: 'Grabgabel' },
     unsure: ['de'],
     categories: ['main'],
-    drawing: 'grelinette',
+    photo: {
+      file: 'grelinette.jpg',
+      credit: 'photo-outil-grelinette',
+      cap: { fr: 'Grelinette (broadfork) à quatre dents et deux manches.', en: 'A broadfork (grelinette) with four tines and two handles.' },
+    },
     body: {
       fr: 'Fourche à main de 3 à 5 dents courbes, à deux manches latéraux. On l’enfonce verticalement, puis on tire les manches vers soi pour soulever et émietter la terre sans la retourner. Inventée par André Grelin, elle est brevetée en 1964. On l’utilise au jardin et en maraîchage pour préparer une planche sans bêcher.',
       en: 'A hand fork with 3 to 5 curved tines and two side handles. Push it in vertically, then pull the handles towards you to lift and crumble the soil without turning it over. Invented by André Grelin, patented in 1964. Used in gardens and market gardens to prepare a bed without digging.',
@@ -77,7 +91,11 @@ export const ENTRIES = [
     term: { fr: 'Rotavator', de: 'Bodenfräse', en: 'Rotary tiller' },
     alt: { fr: 'fraise rotative' },
     categories: ['sol'],
-    drawing: 'rotavator',
+    photo: {
+      file: 'rotavator.jpg',
+      credit: 'photo-outil-rotavator',
+      cap: { fr: 'Fraise rotative Kuhn EL201 (« rotavator »).', en: 'A Kuhn EL201 rotary tiller (rotavator).' },
+    },
     body: {
       fr: 'Fraise rotative entraînée par la prise de force du tracteur. Ses lames tournent et émiettent la couche superficielle du sol en un seul passage. Il prépare rapidement un lit de semence ; un usage répété peut toutefois dégrader la structure et tasser le sol sous la zone fraisée.',
       en: 'A rotary tiller driven by the tractor’s power take-off. Its blades turn and crumble the topsoil in one pass. It prepares a seedbed quickly; repeated use can however damage structure and compact the soil below the tilled layer.',
@@ -88,7 +106,11 @@ export const ENTRIES = [
     id: 'broyeur',
     term: { fr: 'Broyeur de végétaux', de: 'Häcksler', en: 'Shredder / chipper' },
     categories: ['broyage'],
-    drawing: 'broyeur',
+    photo: {
+      file: 'broyeur.jpg',
+      credit: 'photo-outil-broyeur',
+      cap: { fr: 'Broyeur de branches et végétaux Bugnot BV N.45.', en: 'A Bugnot BV N.45 branch and vegetation shredder.' },
+    },
     body: {
       fr: 'Le broyeur réduit branches, tailles et déchets verts en copeaux ou en broyat. Il existe des modèles à disque ou à rotor, portés par un tracteur ou tirés, et des broyeurs de jardin. Le broyat obtenu sert de paillis ou entre au compost.',
       en: 'A shredder turns branches, prunings and green waste into chips or mulch. There are disc and rotor models, tractor-mounted or trailed, and garden shredders. The output is used as mulch or goes to the compost.',
@@ -100,7 +122,11 @@ export const ENTRIES = [
     term: { fr: 'Gyrobroyeur', de: 'Schlegelmulcher', en: 'Flail mower' },
     alt: { de: 'Schlegelmäher' },
     categories: ['broyage'],
-    drawing: 'gyrobroyeur',
+    photo: {
+      file: 'gyrobroyeur.jpg',
+      credit: 'photo-outil-gyrobroyeur',
+      cap: { fr: 'Gyrobroyeur Teagle EKR/S.', en: 'A Teagle EKR/S flail mower.' },
+    },
     body: {
       fr: 'Broyeur à axe horizontal animé par la prise de force. Des marteaux ou des lames fixés à un rotor coupent l’herbe haute, les refus et les jeunes broussailles. Il laisse un couvert haché sur place et sert à l’entretien des prairies, des vergers et des bords de champ.',
       en: 'A horizontal-shaft mower driven by the power take-off. Flails or blades on a rotor cut tall grass, rough growth and young scrub. It leaves the cut material on the ground and is used on pastures, orchards and field margins.',
@@ -111,7 +137,11 @@ export const ENTRIES = [
     id: 'tronconneuse',
     term: { fr: 'Tronçonneuse', de: 'Kettensäge', en: 'Chainsaw' },
     categories: ['broyage'],
-    drawing: 'tronconneuse',
+    photo: {
+      file: 'tronconneuse.jpg',
+      credit: 'photo-outil-tronconneuse',
+      cap: { fr: 'Tronçonneuse Stihl MS 192 C posée sur une souche.', en: 'A Stihl MS 192 C chainsaw on a tree stump.' },
+    },
     body: {
       fr: 'La tronçonneuse coupe le bois avec une chaîne à dents entraînée le long d’un guide. Elle sert à abattre, ébrancher et débiter les arbres, et à entretenir haies et bosquets. Elle se tient à deux mains, avec un équipement de protection (casque, visière, gants, jambières).',
       en: 'A chainsaw cuts wood with a toothed chain running along a guide bar. It is used to fell, prune and cut up trees, and to maintain hedges and copses. Hold it with both hands and wear protective gear (helmet, visor, gloves, leg protection).',
@@ -123,7 +153,11 @@ export const ENTRIES = [
     term: { fr: 'Râteau', de: 'Harke / Rechen', en: 'Rake' },
     alt: { fr: 'gratte' },
     categories: ['main'],
-    drawing: 'rateau',
+    photo: {
+      file: 'rateau.jpg',
+      credit: 'photo-outil-rateau',
+      cap: { fr: 'Râteau à sol (« bow rake ») à dents courbes.', en: 'A bow rake for soil, with curved tines.' },
+    },
     body: {
       fr: 'Outil à main fait d’un manche et d’une barre portant des dents. Il rassemble les feuilles et les déchets, nivele la surface et prépare un lit de semence fin. En allemand, Harke et Rechen désignent le même outil : ce sont deux synonymes, avec des usages régionaux.',
       en: 'A hand tool made of a handle and a toothed bar. It gathers leaves and debris, levels the surface and prepares a fine seedbed. In German, Harke and Rechen name the same tool: two synonyms with regional use.',
@@ -139,7 +173,11 @@ export const ENTRIES = [
     term: { fr: 'Tournevis', de: 'Schraubenzieher', en: 'Screwdriver' },
     alt: { de: 'Schraubendreher' },
     categories: ['main'],
-    drawing: 'tournevis',
+    photo: {
+      file: 'tournevis.jpg',
+      credit: 'photo-outil-tournevis',
+      cap: { fr: 'Tournevis plat à manche rouge.', en: 'A flat-head screwdriver with a red handle.' },
+    },
     body: {
       fr: 'Le tournevis sert à visser et dévisser les vis, et à faire levier sur de petites pièces. La tige porte une empreinte adaptée à la tête de vis (plate, cruciforme, Torx…). En allemand, Schraubenzieher et Schraubendreher sont synonymes ; le premier est le mot courant.',
       en: 'A screwdriver drives and removes screws, and can lever small parts. The tip matches the screw head (slotted, cross, Torx…). In German, Schraubenzieher and Schraubendreher are synonyms; the first is the everyday word.',
@@ -151,7 +189,11 @@ export const ENTRIES = [
     term: { fr: 'Goutte-à-goutte', de: 'Tröpfchenbewässerung', en: 'Drip irrigation' },
     alt: { fr: 'rampe de goutteurs' },
     categories: ['eau'],
-    drawing: 'goutte-a-goutte',
+    photo: {
+      file: 'goutte-a-goutte.jpg',
+      credit: 'photo-outil-goutte-a-goutte',
+      cap: { fr: 'Tube de goutte-à-goutte au pied d’un plant.', en: 'A drip irrigation line at the base of a plant.' },
+    },
     body: {
       fr: 'Système d’irrigation localisée : des goutteurs posés sur une rampe apportent l’eau à la base des plantes, goutte par goutte, à faible débit. La technique moderne est développée en Israël par Simcha Blass à la fin des années 1950. Elle limite le ruissellement et l’évaporation, et peut être enterrée près des racines.',
       en: 'A localised irrigation system: emitters on a line bring water to the foot of each plant, drop by drop, at a low rate. The modern technique was developed in Israel by Simcha Blass in the late 1950s. It limits runoff and evaporation, and can be buried near the roots.',
@@ -163,7 +205,11 @@ export const ENTRIES = [
     term: { fr: 'Vanne électrique', de: 'Elektrisches Ventil', en: 'Electric valve' },
     alt: { fr: 'électrovanne', en: 'solenoid valve' },
     categories: ['eau'],
-    drawing: 'vanne-electrique',
+    photo: {
+      file: 'vanne-electrique.jpg',
+      credit: 'photo-outil-vanne-electrique',
+      cap: { fr: 'Quatre électrovannes d’arrosage.', en: 'Four irrigation solenoid valves.' },
+    },
     body: {
       fr: 'Une vanne électrique s’ouvre ou se ferme par un petit électroaimant, le solénoïde, commandé par un programmateur ou un capteur. Sur un réseau d’irrigation, elle découpe le réseau en secteurs arrosés à tour de rôle. Une vanne d’arrêt générale coupe l’ensemble.',
       en: 'An electric valve opens or closes through a small electromagnet, the solenoid, driven by a timer or a sensor. On an irrigation network it divides the network into sectors watered in turn. A main stop valve shuts the whole system.',
@@ -175,7 +221,11 @@ export const ENTRIES = [
     term: { fr: 'Borne d’irrigation', de: 'Bewässerungshydrant', en: 'Irrigation hydrant' },
     alt: { de: 'Hydrant', en: 'standpipe' },
     categories: ['eau'],
-    drawing: 'borne',
+    photo: {
+      file: 'borne-irrigation.jpg',
+      credit: 'photo-outil-borne-irrigation',
+      cap: { fr: 'Borne d’irrigation avec volante et tuyau raccordé.', en: 'An irrigation hydrant with a handwheel and connected hose.' },
+    },
     body: {
       fr: 'Point de raccordement d’un réseau collectif sous pression, en bord de parcelle. Elle comprend une vanne d’entrée et, selon les modèles, un régulateur de pression, un limiteur de débit et un compteur. La norme européenne EN 14267 fixe cette terminologie et les prescriptions techniques.',
       en: 'A connection point on a collective pressurised network, at the edge of a field. It has an inlet valve and, depending on the model, a pressure regulator, a flow limiter and a meter. European standard EN 14267 fixes this terminology and the technical requirements.',
@@ -187,7 +237,11 @@ export const ENTRIES = [
     term: { fr: 'Forage', de: 'Bohrung', en: 'Borehole / drilling' },
     alt: { de: 'Bohrloch' },
     categories: ['eau'],
-    drawing: 'forage',
+    photo: {
+      file: 'forage.jpg',
+      credit: 'photo-outil-forage',
+      cap: { fr: 'Machine de forage d’un puits d’eau montée sur camion.', en: 'A truck-mounted water-well drilling rig.' },
+    },
     body: {
       fr: 'Un forage est un trou creusé dans le sol, souvent tubé, pour atteindre une nappe d’eau. On y descend une pompe qui remonte l’eau vers la surface. Au jardin ou en agriculture, il permet d’irriguer sans dépendre d’un réseau collectif.',
       en: 'A borehole is a hole drilled into the ground, often cased, to reach a water table. A pump is lowered into it to bring water to the surface. In a garden or on a farm it allows irrigation without a collective network.',
@@ -210,7 +264,11 @@ export const ENTRIES = [
     id: 'beche',
     term: { fr: 'Bêche', de: 'Spaten', en: 'Spade' },
     categories: ['main'],
-    drawing: 'beche',
+    photo: {
+      file: 'beche.jpg',
+      credit: 'photo-outil-beche',
+      cap: { fr: 'Bêche IDEAL « Gärtner Form » à lame plate.', en: 'An IDEAL Gärtner Form spade with a flat blade.' },
+    },
     body: {
       fr: 'Outil à main pour creuser et retourner la terre : une lame plate en acier au bout d’un manche, que l’on enfonce avec le pied puis bascule. À la différence de la pelle, qui déplace de la matière, la bêche découpe et retourne le sol sur place. Elle sert à préparer une planche, un trou de plantation ou à incorporer du compost.',
       en: 'A hand tool for digging and turning soil: a flat steel blade at the end of a handle, driven in with the foot and levered back. Unlike a shovel, which moves material, a spade cuts and turns the soil in place. It prepares a bed, a planting hole, or works in compost.',
@@ -222,7 +280,11 @@ export const ENTRIES = [
     term: { fr: 'Scie à onglet', de: 'Gehrungssäge', en: 'Miter saw' },
     alt: { de: 'Kapp- und Gehrungssäge' },
     categories: ['main'],
-    drawing: 'scie-a-onglet',
+    photo: {
+      file: 'scie-a-onglet.jpg',
+      credit: 'photo-outil-scie-a-onglet',
+      cap: { fr: 'Scie à onglet électrique, à lame circulaire sur bras pivotant.', en: 'A power miter saw, with a circular blade on a pivoting arm.' },
+    },
     body: {
       fr: 'Scie destinée à couper du bois à un angle précis. Deux formes existent : la scie à onglet manuelle, utilisée avec une boîte à onglets qui guide la lame, et la scie à onglet électrique, à lame circulaire montée sur un bras pivotant. Elle sert aux encadrements, plinthes et assemblages d’angle.',
       en: 'A saw for cutting wood at a precise angle. Two forms exist: the manual miter saw, used with a miter box that guides the blade, and the power miter saw, with a circular blade on a pivoting arm. It is used for frames, skirting boards and angled joints.',
@@ -234,7 +296,11 @@ export const ENTRIES = [
     term: { fr: 'Équerre', de: 'Winkel', en: 'Square' },
     alt: { en: 'try square', de: 'Anschlagwinkel' },
     categories: ['main'],
-    drawing: 'equerre',
+    photo: {
+      file: 'equerre.jpg',
+      credit: 'photo-outil-equerre',
+      cap: { fr: 'Équerre de menuisier à talon en bois et lame en acier.', en: 'A carpenter’s try square with a wooden stock and steel blade.' },
+    },
     body: {
       fr: 'Instrument formé de deux branches ajustées à angle droit, pour tracer ou vérifier un angle droit. La branche épaisse, le talon, s’appuie sur le chant de la pièce, l’autre sert de règle. Les modèles gradués permettent aussi de mesurer et de reporter des cotes.',
       en: 'An instrument made of two arms set at a right angle, for drawing or checking a square corner. The thick arm, the stock, rests against the edge of the piece; the other is a rule. Graduated models also measure and transfer dimensions.',
@@ -246,7 +312,11 @@ export const ENTRIES = [
     term: { fr: 'Visseuse', de: 'Akkuschrauber', en: 'Cordless screwdriver' },
     alt: { en: 'power screwdriver', de: 'Schrauber' },
     categories: ['main'],
-    drawing: 'visseuse',
+    photo: {
+      file: 'visseuse.jpg',
+      credit: 'photo-outil-visseuse',
+      cap: { fr: 'Visseuse-perceuse sans fil MacAllister 18 V, avec mandrin et embout.', en: 'A MacAllister 18 V cordless drill/driver, with chuck and bit.' },
+    },
     body: {
       fr: 'Outil électrique portatif, le plus souvent sans fil, pour visser et dévisser rapidement. Un mandrin tient l’embout adapté à la tête de vis, et un coupleur limite le serrage pour ne pas abîmer la vis ni la pièce. Contrairement au tournevis, c’est le moteur qui fait le travail.',
       en: 'A portable power tool, usually cordless, for driving and removing screws quickly. A chuck holds the bit that matches the screw head, and a clutch limits the torque so the screw and the piece are not damaged. Unlike a hand screwdriver, the motor does the work.',
@@ -263,7 +333,11 @@ export const ENTRIES = [
     alt: { fr: 'griffe de jardin, griffe à gratter', de: 'Kleingrubber, Hühnerkralle', en: 'claw, hand fork' },
     unsure: ['en'],
     categories: ['main'],
-    drawing: 'griffe',
+    photo: {
+      file: 'griffe.jpg',
+      credit: 'photo-outil-griffe',
+      cap: { fr: 'Griffe de jardin à dents courbes et manche court.', en: 'A hand cultivator with curved prongs and a short handle.' },
+    },
     body: {
       fr: 'Outil à main à manche court et à trois à cinq griffes métalliques courbes, imitées de la patte d’une poule. On le passe sur la surface du sol pour ameublir, gratter et arracher les jeunes adventices, sur de petites surfaces (massifs, plates-bandes) sans retourner la terre. La version à long manche, le croc à fumier (allemand Krail), remue le compost et le fumier.',
       en: 'A hand tool with a short handle and three to five curved metal prongs, modelled on a hen’s foot. Drawn across the soil surface, it loosens the top layer, scratches and pulls up young weeds on small areas (beds, borders) without turning the earth. The long-handled version, the manure fork (German Krail), turns compost and dung.',
@@ -274,7 +348,11 @@ export const ENTRIES = [
     id: 'binette',
     term: { fr: 'Binette', de: 'Hacke', en: 'Hoe' },
     categories: ['main'],
-    drawing: 'binette',
+    photo: {
+      file: 'binette.jpg',
+      credit: 'photo-outil-binette',
+      cap: { fr: 'Binette à lame métallique et long manche, posée sur l’herbe.', en: 'A hoe with a metal blade and long handle, lying on grass.' },
+    },
     body: {
       fr: 'Outil à main formé d’une lame métallique et d’un manche qui font un angle aigu, utilisé pour biner et sarcler. Le binage ameublit la couche superficielle du sol autour des plantes cultivées ; lorsque l’on bine pour désherber, on parle de sarclage. La lame mesure environ 15 cm et doit être affûtée régulièrement pour bien pénétrer dans le sol ; le manche mesure de 1 à 1,20 m. En allemand, on dit Hacke, un outil à main qui ameublit et détache le sol ; en anglais, hoe.',
       en: 'A hand tool made of a metal blade and a handle set at an acute angle, used for hoeing and weeding. Hoeing loosens the surface layer of the soil around the cultivated plants; hoeing done to remove weeds is called sarclage (weeding). The blade is about 15 cm long and needs regular sharpening to penetrate the soil well; the handle is 1 to 1.20 m long. German says Hacke, a hand tool that loosens and breaks up the soil; English says hoe.',
@@ -291,7 +369,11 @@ export const ENTRIES = [
     alt: { fr: 'sarclète, sarcloir' },
     unsure: ['de', 'en'],
     categories: ['main'],
-    drawing: 'sarclette',
+    photo: {
+      file: 'sarclette.jpg',
+      credit: 'photo-outil-sarclette',
+      cap: { fr: 'Sarcloir à trois griffes (outil central), à côté d’autres outils.', en: 'A three-pronged sarcloir (centre), beside other tools.' },
+    },
     body: {
       fr: 'Instrument servant à sarcler, c’est-à-dire à arracher les plantes spontanées sans retourner la terre. Wikipédia fait rediriger le mot « sarclette » vers « sarcloir » : un manche au bout duquel se trouvent généralement trois griffes de métal, qui grattent la terre en surface. Le Wiktionnaire donne le mot au féminin, avec la variante sarclète, et cite des emplois variés : creuser des sillons, désherber, sarcler des rangs espacés ou resserrés.',
       en: 'A tool used for sarclage, that is, pulling up spontaneous plants (weeds) without turning the soil. Wikipedia redirects the word “sarclette” to “sarcloir”: a handle with usually three metal prongs at its end, which scratch the surface of the soil. The Wiktionary gives the word as feminine, with the variant sarclète, and quotes varied uses: digging furrows, weeding, hoeing rows spaced wide or narrow.',
@@ -307,7 +389,11 @@ export const ENTRIES = [
     term: { fr: 'Herse', de: 'Egge', en: 'Harrow' },
     alt: { fr: 'herse à dents, herse étrille', en: 'tine harrow, weed harrow' },
     categories: ['sol'],
-    drawing: 'herse',
+    photo: {
+      file: 'herse.jpg',
+      credit: 'photo-outil-herse',
+      cap: { fr: 'Petite herse à dents sur roues.', en: 'A small tine harrow with wheels.' },
+    },
     body: {
       fr: 'Outil à dents ou à disques, tiré par un tracteur ou un animal, que l’on passe sur un sol déjà travaillé pour casser les mottes, niveler la surface et recouvrir légèrement les semis. La herse à dents travaille en surface ; la herse à disques, plus lourde, pénètre davantage. Elle prépare le lit de semence et, sur une jeune culture, peut arracher les plantules d’adventices.',
       en: 'A toothed or disked implement, pulled by a tractor or an animal, drawn over already-worked soil to break clods, level the surface and lightly cover the seed. A tine harrow works the surface; a disc harrow is heavier and penetrates more. It prepares the seedbed and, on a young crop, can uproot weed seedlings.',
@@ -319,7 +405,11 @@ export const ENTRIES = [
     term: { fr: 'Épierreuse', de: 'Steinsammler', en: 'Stone picker' },
     alt: { de: 'Steinschwader', en: 'rock picker' },
     categories: ['sol'],
-    drawing: 'epierreuse',
+    photo: {
+      file: 'epierreuse.jpg',
+      credit: 'photo-outil-epierreuse',
+      cap: { fr: 'Épierreuse Kivi-Pekka au travail dans un champ pierreux.', en: 'A Kivi-Pekka stone picker working in a stony field.' },
+    },
     body: {
       fr: 'Machine remorquée qui débarrasse un champ des pierres remontées par le travail du sol ou le gel. Des dents ou un tapis relèvent les pierres, une grille les sépare de la terre — qui retombe au sol — et elles sont remontées dans une trémie, vidée ensuite en bout de parcelle. Elle protège les machines de récolte et améliore le lit de semence des sols caillouteux.',
       en: 'A trailed machine that clears a field of the stones brought up by tillage or frost. Tines or a belt lift the stones, a grid separates them from the soil — which falls back to the ground — and they are carried up into a hopper, emptied later at the field edge. It protects harvesting machinery and improves the seedbed on stony soils.',
@@ -331,7 +421,11 @@ export const ENTRIES = [
     term: { fr: 'Rouleau', de: 'Walze', en: 'Roller' },
     alt: { fr: 'rouleau agricole, rouleau lisse', de: 'Ackerwalze', en: 'land roller, field roller' },
     categories: ['sol'],
-    drawing: 'rouleau',
+    photo: {
+      file: 'rouleau.jpg',
+      credit: 'photo-outil-rouleau',
+      cap: { fr: 'Rouleau Cambridge Väderstad Rollex à anneaux.', en: 'A Väderstad Rollex Cambridge ring roller.' },
+    },
     body: {
       fr: 'Gros cylindre, lisse, à anneaux ou à cage, tiré derrière le tracteur pour rappuyer le sol. Après le semis, le roulage met la terre au contact de la graine et favorise la levée ; il écrase aussi les petites mottes et les cailloux. Sur une jeune prairie, il redresse les plantes déchaussées par le gel.',
       en: 'A large cylinder, smooth, ringed or cage type, pulled behind the tractor to firm the soil. After sowing, rolling brings the earth into contact with the seed and helps germination; it also crushes small clods and stones. On a young pasture it presses back plants lifted by frost.',
@@ -348,7 +442,11 @@ export const ENTRIES = [
     alt: { fr: 'déchaumeuse' },
     unsure: ['de'],
     categories: ['sol'],
-    drawing: 'dechaumeur',
+    photo: {
+      file: 'dechaumeur.jpg',
+      credit: 'photo-outil-dechaumeur',
+      cap: { fr: 'Déchaumeur à disques indépendants Amazone Catros XL 3003.', en: 'An Amazone Catros XL 3003 independent-disc stubble cultivator.' },
+    },
     body: {
       fr: 'Outil de travail superficiel, à dents ou à disques, passé juste après la récolte pour casser et mélanger les chaumes et les résidus à la couche superficielle du sol. Il favorise la décomposition des pailles et fait lever les graines d’adventices, que l’on détruit ensuite. Trop profond (au-delà de 5 à 7 cm), il dessèche le sol ; deux passages superficiels enfouissent mieux les pailles qu’un seul passage profond.',
       en: 'A shallow-working implement, with tines or discs, used just after harvest to break up and mix stubble and residues into the topsoil. It helps the straw decompose and brings weed seeds up to germinate, to be destroyed by a later pass. Worked too deep (beyond 5–7 cm), it dries the soil; two shallow passes bury straw better than one deep one.',
@@ -364,7 +462,11 @@ export const ENTRIES = [
     term: { fr: 'Rotative', de: 'Kreiselegge', en: 'Rotary harrow' },
     alt: { fr: 'herse rotative' },
     categories: ['sol'],
-    drawing: 'rotative',
+    photo: {
+      file: 'rotative.jpg',
+      credit: 'photo-outil-rotative',
+      cap: { fr: 'Herse rotative Kuhn HR 304 avec rouleau et semoir Premia 300.', en: 'A Kuhn HR 304 power harrow with packer roller and Premia 300 seed drill.' },
+    },
     body: {
       fr: 'Herse animée par la prise de force, dont les dents sont montées sur des rotors à axe vertical. Les rotors émiettent les mottes et mélangent la terre et la matière organique pour préparer un lit de semence fin. Un rouleau règle la profondeur, de 5 à 10 cm environ. Elle travaille lentement (3 à 7 km/h) et peut être attelée à un semoir pour semer en un seul passage.',
       en: 'A harrow driven by the power take-off, with teeth mounted on vertical-axis rotors. The rotors crumble clods and mix soil and organic matter to prepare a fine seedbed. A roller sets the depth, about 5–10 cm. It works slowly (3–7 km/h) and can be combined with a seed drill to sow in one pass.',
@@ -380,7 +482,11 @@ export const ENTRIES = [
     term: { fr: 'Charrue', de: 'Pflug', en: 'Plough' },
     alt: { fr: 'charrue à socs, charrue à versoir' },
     categories: ['sol'],
-    drawing: 'charrue',
+    photo: {
+      file: 'charrue.jpg',
+      credit: 'photo-outil-charrue',
+      cap: { fr: 'Charrue à versoirs Oliver à quatre corps.', en: 'An Oliver four-bottom mouldboard plough.' },
+    },
     body: {
       fr: 'La charrue est l’instrument du labour : elle découpe une bande de terre et la retourne. Dans la charrue à socs, dite aussi charrue à versoir, un soc coupe horizontalement la terre au fond de la raie, un coutre la découpe verticalement, et un versoir soulève et retourne la bande ; une rasette prélève une bande superficielle. L’ensemble est porté par l’âge et fixé sur le sep. La charrue à disques remplace cet ensemble par un ou plusieurs disques concaves : elle coupe et retourne la terre sans soc ni versoir. L’araire, plus ancien et symétrique, fend la surface sur une dizaine de centimètres sans la retourner. La charrue à socs, elle, est dissymétrique et rejette la terre d’un seul côté. Une sous-soleuse n’a ni soc ni versoir : ses dents fendent le sol en profondeur sans le retourner.',
       en: 'The plough is the implement of ploughing: it cuts a slice of soil and turns it over. In the mouldboard plough (charrue à socs), a share cuts the soil horizontally at the furrow bottom, a coulter cuts it vertically, and a mouldboard lifts and turns the slice; a skim coulter takes a shallow slice. The parts are carried by the beam and mounted on the plough body. The disc plough replaces this set with one or more concave discs: it cuts and turns the soil without a share or mouldboard. The older, symmetrical ard scratches the surface to about ten centimetres without turning it. The mouldboard plough is asymmetrical and throws the soil to one side only. A subsoiler has neither share nor mouldboard: its tines crack the soil deep down without turning it.',
@@ -396,7 +502,11 @@ export const ENTRIES = [
     term: { fr: 'Soc', de: 'Pflugschar', en: 'Ploughshare' },
     alt: { fr: 'soc de charrue', de: 'Schar', en: 'share' },
     categories: ['sol'],
-    drawing: 'soc',
+    photo: {
+      file: 'soc.jpg',
+      credit: 'photo-outil-soc',
+      cap: { fr: 'Soc (pièce plane) et versoir (pièce courbe) d’une charrue.', en: 'A ploughshare (flat part) and mouldboard (curved part).' },
+    },
     body: {
       fr: 'Le soc est la pièce travaillante en acier fixée à l’avant du corps de charrue, devant le versoir. Il coupe horizontalement la bande de labour à la profondeur voulue ; le versoir, placé au-dessus et dans son prolongement, soulève ensuite cette bande et la retourne. C’est la pièce la plus exposée à l’usure : on le remplace périodiquement avec ses boulons, d’autant plus souvent que le sol est caillouteux. Une sous-soleuse n’a ni soc ni versoir : ses dents fendent le sol sans le retourner.',
       en: 'The share is the steel working part fixed to the front of the plough body, ahead of the mouldboard. It cuts the furrow slice horizontally at the required depth; the mouldboard, set above and in line with it, then lifts the slice and turns it over. It is the part most exposed to wear: it is replaced periodically with its bolts, the more often on stony ground. A subsoiler has neither share nor mouldboard: its tines crack the soil without turning it.',
@@ -413,7 +523,11 @@ export const ENTRIES = [
     alt: { fr: 'charrue-chisel, cultivateur à dents', en: 'chisel plow' },
     unsure: ['de'],
     categories: ['sol'],
-    drawing: 'chisel',
+    photo: {
+      file: 'chisel.jpg',
+      credit: 'photo-outil-chisel',
+      cap: { fr: 'Charrue-chisel à dents courbes.', en: 'A chisel plough with curved tines.' },
+    },
     body: {
       fr: 'Cultivateur lourd à dents étroites et rigides, tiré en profondeur (souvent 25 à 30 cm) sans retourner la terre. Les dents fendent le sol et brisent une semelle de labour ou une zone tassée, en laissant les résidus en surface. On l’appelle aussi charrue-chisel ; la pièce qui fend le sol est la dent de chisel.',
       en: 'A heavy cultivator with narrow, rigid tines, drawn to work deep (often 25–30 cm) without turning the soil. The tines crack the soil and break a plough pan or compacted layer, leaving residues on the surface. Also called a chisel plough; the part that splits the soil is the chisel tine.',
@@ -475,4 +589,33 @@ export const SOURCE_ORDER = [
   'wiki-hoe',
   'wikt-sarclette',
   'wiki-sarcloir',
+  // Photo credits, appended last so the citation numbers above stay stable.
+  'photo-outil-sous-soleuse',
+  'photo-outil-decompacteur',
+  'photo-outil-rotavator',
+  'photo-outil-herse',
+  'photo-outil-epierreuse',
+  'photo-outil-rouleau',
+  'photo-outil-dechaumeur',
+  'photo-outil-rotative',
+  'photo-outil-soc',
+  'photo-outil-chisel',
+  'photo-outil-broyeur',
+  'photo-outil-gyrobroyeur',
+  'photo-outil-tronconneuse',
+  'photo-outil-charrue',
+  'photo-outil-grelinette',
+  'photo-outil-rateau',
+  'photo-outil-tournevis',
+  'photo-outil-beche',
+  'photo-outil-scie-a-onglet',
+  'photo-outil-equerre',
+  'photo-outil-visseuse',
+  'photo-outil-griffe',
+  'photo-outil-binette',
+  'photo-outil-sarclette',
+  'photo-outil-goutte-a-goutte',
+  'photo-outil-vanne-electrique',
+  'photo-outil-borne-irrigation',
+  'photo-outil-forage',
 ];

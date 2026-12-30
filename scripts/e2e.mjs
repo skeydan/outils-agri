@@ -1,7 +1,8 @@
 // Browser check of the single page: screenshots of the four tabs (desktop
 // and phone, light and dark, French and English), the tab bar and hash
-// routing, the presence of the three FR–DE–EN terms and a source on every
-// glossary card, the numbered legends of the sketches, and citations.
+// routing, the three FR–DE–EN terms and a source on every glossary card,
+// tool photos and their credits, the preserved process SVG drawings, and
+// citations.
 // Fails on any console error or warning, and on any horizontal overflow.
 //
 //   npm i
@@ -16,6 +17,9 @@ import { mkdirSync } from 'node:fs';
 
 const BASE = process.env.BASE || 'http://localhost:9417';
 const SHOTS = process.env.SHOTS || '/tmp/agri-shots';
+// Pinned independently of the data: the unit test also pins the exact ids.
+const toolPhotoCount = 28;
+const toolDrawingCount = 2;
 mkdirSync(SHOTS, { recursive: true });
 
 const devices = {
@@ -46,6 +50,25 @@ async function waitFor(page, fn, arg, what = 'condition') {
 const route = (page, r) => waitFor(page, (r) => document.documentElement.dataset.route === r, r, `route ${r}`);
 const overflowOf = (page) => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
 
+async function loadPhotos(page, selector, tag) {
+  // Scroll through the page so every lazy photo enters the viewport.
+  await page.evaluate(async () => {
+    const step = window.innerHeight * 0.8;
+    for (let y = 0; y < document.body.scrollHeight; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((r) => setTimeout(r, 60));
+    }
+    window.scrollTo(0, document.body.scrollHeight);
+  });
+  await page.waitForTimeout(600);
+  const state = await page.evaluate((selector) => [...document.querySelectorAll(selector)].map((im) => ({
+    src: im.getAttribute('src'), complete: im.complete, width: im.naturalWidth,
+  })), selector);
+  ok(state.every((im) => im.complete && im.width > 0),
+    `${tag} photos not loaded: ${state.filter((im) => !im.complete || im.width === 0).map((im) => im.src).join(', ')}`);
+  await page.evaluate(() => window.scrollTo(0, 0));
+}
+
 const label = (lang, fr, en) => (lang === 'fr' ? fr : en);
 
 for (const device of Object.keys(devices)) {
@@ -62,6 +85,15 @@ for (const device of Object.keys(devices)) {
       ok(await page.locator('#tab-outils .entry').count() === 30, `${tag} 30 glossary cards`);
       ok(await page.locator('#tab-outils .entry .term').count() === 30 * 3, `${tag} three terms per card`);
       ok(await page.locator('#tab-outils .entry .entry-src a').count() >= 30, `${tag} a source on every card`);
+      ok(await page.locator('#tab-outils .entry-art img').count() === toolPhotoCount, `${tag} ${toolPhotoCount} tool photos`);
+      ok(await page.locator('#tab-outils .entry-art svg').count() === toolDrawingCount, `${tag} ${toolDrawingCount} fallback tool SVG drawings`);
+      ok(await page.locator('#tab-outils .tool-photo figcaption a.src').count() === toolPhotoCount, `${tag} a photo credit on every photo card`);
+      const photoTextOk = await page.evaluate(() => [...document.querySelectorAll('#tab-outils .tool-photo')].every((fig) => {
+        const img = fig.querySelector('img');
+        return img.alt.trim().length > 0 && fig.querySelector('figcaption').textContent.includes(img.alt);
+      }));
+      ok(photoTextOk, `${tag} every tool photo has alt text repeated in its caption`);
+      await loadPhotos(page, '#tab-outils .tool-photo img', tag);
       const cardIds = await page.evaluate(() => [...document.querySelectorAll('#tab-outils .entry')].map((n) => n.id));
       ok(new Set(cardIds).size === cardIds.length, `${tag} no tool card duplicated across categories`);
       ok(await page.isVisible('#sources-outils'), `${tag} source list at the bottom`);
@@ -72,6 +104,8 @@ for (const device of Object.keys(devices)) {
       await page.click('#tabs a[data-tab="techniques"]');
       await route(page, 'techniques/main');
       ok(await page.locator('#tab-techniques .entry').count() === 17, `${tag} 17 techniques`);
+      ok(await page.locator('#tab-techniques .entry-art svg').count() === 17, `${tag} the 17 technique SVG drawings are preserved`);
+      ok(await page.locator('#tab-techniques .entry-art img').count() === 0, `${tag} no photo replaces a technique drawing`);
       ok(await page.isVisible('[data-tab-panel="techniques"]') && !(await page.isVisible('[data-tab-panel="outils"]')), `${tag} only the techniques panel`);
       ok(await page.evaluate(() => window.scrollY === 0), `${tag} tab change scrolls to the top`);
       overflow = await overflowOf(page);
@@ -84,20 +118,7 @@ for (const device of Object.keys(devices)) {
       ok(await page.locator('#tab-engraisverts .entry .term').count() === 12 * 3, `${tag} three terms per plant`);
       ok(await page.locator('#tab-engraisverts .entry img').count() === 12, `${tag} one photo per plant`);
       ok(await page.locator('#tab-engraisverts .ev-photo figcaption a.src').count() === 12, `${tag} a photo credit on every card`);
-      // Scroll through the page so every lazy photo enters the viewport.
-      await page.evaluate(async () => {
-        const step = window.innerHeight * 0.8;
-        for (let y = 0; y < document.body.scrollHeight; y += step) {
-          window.scrollTo(0, y);
-          await new Promise((r) => setTimeout(r, 60));
-        }
-        window.scrollTo(0, document.body.scrollHeight);
-      });
-      await page.waitForTimeout(600);
-      const photosLoaded = await page.evaluate(() => [...document.querySelectorAll('#tab-engraisverts .entry img')]
-        .every((im) => im.complete && im.naturalWidth > 0));
-      ok(photosLoaded, `${tag} all photos loaded`);
-      await page.evaluate(() => window.scrollTo(0, 0));
+      await loadPhotos(page, '#tab-engraisverts .entry img', tag);
       ok(await page.isVisible('#sources-engraisverts'), `${tag} green-manure source list`);
       ok(await page.isVisible('[data-tab-panel="engraisverts"]') && !(await page.isVisible('[data-tab-panel="techniques"]')), `${tag} only the green-manure panel`);
       overflow = await overflowOf(page);
@@ -108,6 +129,7 @@ for (const device of Object.keys(devices)) {
       await route(page, 'esquisses/main');
       ok(await page.locator('figure.sketch').count() === 13, `${tag} 13 sketches`);
       ok(await page.locator('figure.sketch svg').count() === 13, `${tag} 13 SVG drawings`);
+      ok(await page.locator('figure.sketch img').count() === 0, `${tag} no photo replaces a thematic sketch`);
       ok(await page.locator('.sketch-legend').count() === 13, `${tag} 13 legends`);
       overflow = await overflowOf(page);
       ok(overflow <= 0, `${tag} sketches: horizontal overflow ${overflow}px`);

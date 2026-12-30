@@ -26,10 +26,12 @@ A tab bar at the top with four tabs:
   - **Irrigation et eau** (5): goutte-à-goutte, vanne électrique, borne
     d’irrigation, forage, nappe phréatique.
 
-  Each card has a hand-drawn SVG sketch, an explanation in French (and a
-  shorter English version), the three terms **FR / DE / EN**, and its source.
-  A `?` marks a German or English equivalent that still needs checking; the
-  list is in the report of the build and in the data file.
+  28 of the 29 physical entries have credited photos. Two cards keep a
+  hand-drawn SVG: the fissurateur, for which no suitable free photo was
+  validated, and the abstract groundwater-table notion. Every card has an explanation in
+  French (and a shorter English version), the three terms **FR / DE / EN**,
+  and its source. A `?` marks a German or English equivalent that still needs
+  checking; the list is in the report of the build and in the data file.
 - **Techniques** (`#techniques`): 17 techniques — sous-solage, décompactage,
   labour, travail du sol, travail superficiel, hersage, fraisage, billonnage,
   pseudo-labour, semis direct, techniques culturales simplifiées (TCS),
@@ -91,19 +93,26 @@ Everything is data-driven. Add an object to `site/data/glossary.js` (or
   term: { fr: '…', de: '…', en: '…' },
   unsure: ['de'],              // optional, shows a « ? »
   categories: ['sol'],         // glossary only
-  drawing: 'tool-drawing-key', // a key in site/drawings/tools.js
+  photo: {                     // glossary only; omit when using a drawing
+    file: 'unique-id.jpg',     // in site/img/outils/
+    credit: 'photo-outil-unique-id',
+    cap: { fr: '…', en: '…' },
+  },
+  // drawing: 'tool-drawing-key', // SVG fallback instead of `photo`
   body: { fr: '…', en: '…' },
   sources: ['source-id'],
 }
 ```
 
-Then add the drawing to `site/drawings/tools.js` and, if the source is new,
-add it to `site/data/sources.js` and to the tab’s `SOURCE_ORDER`. No rendering
-code changes. `npm test` checks that every entry has three terms, both
-explanations, a drawing and a listed source. For the green-manure tab, add a
-`photo` block instead of a drawing: the file in `site/img/engraisverts/`, a
-credit source id (author, license, source page) and a caption in French and
-English.
+For a glossary entry, use either a `photo` block or a `drawing` key. Add the
+photo to `site/img/outils/`, or the SVG to `site/drawings/tools.js`. Techniques
+keep their drawings from `site/drawings/techniques.js`. If the documentary or
+photo-credit source is new, add it to `site/data/sources.js` and to the tab’s
+`SOURCE_ORDER`; a photo credit needs its author, license, license URL, Commons
+file page and a note about modifications. No rendering code changes. `npm test`
+checks that every entry has three terms, both explanations, a credited photo
+or a drawing, and the listed sources. Green manures use the same `photo`
+pattern, with files in `site/img/engraisverts/`.
 
 ## URLs
 
@@ -148,9 +157,11 @@ npm i && npm run e2e   # browser checks with Playwright, BASE=http://localhost:9
 ```
 
 - `tests/glossary.test.mjs`: every glossary entry has its three terms, a
-  French and an English explanation, a hand-drawn SVG and at least one
-  source; ids and categories are valid; the four categories have the expected
-  entries; every listed source exists, is https, and is cited.
+  French and an English explanation, a credited photo whose file exists or a
+  hand-drawn SVG, and at least one source; ids and categories are valid; the
+  four categories have the expected entries; every listed source exists, is
+  https, and is cited, including photo credits. The 28 photo ids and two
+  intentional SVG fallbacks are pinned, and no unused tool SVG may remain.
 - `tests/content.test.mjs`: same checks for the techniques; every sketch has
   a drawing, a numbered legend (1..n), both texts and sources; the nine scene
   sketches also carry French, German and English labels; every `[n]`
@@ -166,10 +177,10 @@ npm i && npm run e2e   # browser checks with Playwright, BASE=http://localhost:9
 - `scripts/e2e.mjs`: screenshots of the four tabs (desktop and phone, light
   and dark, French and English, into `/tmp/agri-shots`); the tab bar and hash
   routing; three terms and a source on every glossary card, and no tool card
-  duplicated across categories; the green-manure photos, their credits and
-  their loading; the thirteen sketches and their legends; citations; language
-  and theme switches. Fails on any console error or warning or any horizontal
-  overflow.
+  duplicated across categories; every tool and green-manure photo, its alt
+  text, credit and actual loading; the seventeen technique drawings and
+  thirteen thematic sketches kept as SVG; citations; language and theme
+  switches. Fails on any console error or warning or any horizontal overflow.
 
 ## Layout
 
@@ -187,9 +198,10 @@ site/
   data/engraisverts.js    the 12 green manures, services and source order
   data/sketches.js        the 13 large sketches (titles, legends, texts)
   data/sources.js         every source, by id
-  drawings/tools.js       one hand-drawn SVG per tool
+  drawings/tools.js       hand-drawn SVG fallbacks for glossary entries
   drawings/techniques.js  one hand-drawn SVG per technique
-  drawings/sketches.js    the twelve large drawings
+  drawings/sketches.js    the thirteen large drawings
+  img/outils/             the credited photos of tools and machines
   img/engraisverts/       the credited photos of the green manures
   tabs/glossary.js        renders the glossary
   tabs/techniques.js      renders the techniques
@@ -211,10 +223,12 @@ policy (`deploy/default.conf.template`), listening on `$PORT` (default 8080).
 
 ## Sources and respect
 
-Texts and drawings are original. The green-manure photos are third-party
-images from Wikimedia Commons, credited with author, license and source page
-in the tab’s source list; each was reduced in size for the web. Facts come
-from the documents listed at the bottom of each tab: French and German
+Texts and drawings are original. The tool and green-manure photos are
+third-party images from Wikimedia Commons, credited with author, license,
+license URL and source page in the tab’s source list. The tool photos were
+optimised for the web without cropping; each credit states whether the image
+was reduced or only re-encoded at its original dimensions. Facts come from the
+documents listed at the bottom of each tab: French and German
 Wikipedia pages, the AFNOR catalogue entry for EN 14267 (irrigation hydrants),
 and one trade article on decompactors. Numbers were copied as published (50 cm
 for subsoiling, 25–45 cm for a decompactor, 1–5 cm and three to four weeks for
@@ -251,7 +265,10 @@ wood, leaf, soil, water) has dark-theme variants.
 
 ## Source credits
 
-The documentary sources are linked from the tool. The green-manure photos are
-Wikimedia Commons files under CC BY / CC BY-SA licenses, credited with author,
-license, license URL and source page in the engrais verts source list; the
-images were reduced in size for the web.
+The documentary sources are linked from the tool. The tool and green-manure
+photos are Wikimedia Commons files under the license or public-domain terms
+stated on each file page. Every photo credit names the author, license, license
+URL and Commons source page in the relevant tab’s source list and states the
+modification made. No tool image was cropped; credits distinguish resizing from
+re-encoding at the original dimensions. A caption identifies the exact machine
+or tool shown rather than treating one model as representative of every variant.

@@ -533,4 +533,146 @@ export const SOURCES = {
     url: 'https://commons.wikimedia.org/wiki/File:2019_Blutklee_01.jpg',
     note: 'Fichier « 2019 Blutklee 01 ». Licence CC BY-SA 4.0 : creativecommons.org/licenses/by-sa/4.0. Image réduite pour le web.',
   },
+  // Photos of the tool and machine cards. Each credit states the web
+  // optimisation applied; small images may only be re-encoded, not resized.
+  'photo-outil-sous-soleuse': {
+    title: 'Photo : sous-soleuse Evers — Blonder1984, CC BY-SA 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Subsoiler_Evers.jpg',
+    note: 'Fichier « Subsoiler Evers ». Licence retenue parmi celles proposées : CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/. Image réduite pour le web.',
+  },
+  'photo-outil-decompacteur': {
+    title: 'Photo : décompacteur HE-VA Sub-Tiller — Sebleouf, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Sommet_de_l%27%C3%89levage_2019_-_D%C3%A9compacteur_HE-VA_Sub-Tiller.jpg',
+    note: 'Fichier « Sommet de l’Élevage 2019 - Décompacteur HE-VA Sub-Tiller ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-rotavator': {
+    title: 'Photo : fraise rotative Kuhn EL201 — BulldozerD11, CC BY-SA 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Kuhn_EL201_-_rotavator_at_Bernard_Saunders_WD_2008_-_IMG_4072.jpg',
+    note: 'Fichier « Kuhn EL201 - rotavator at Bernard Saunders WD 2008 - IMG 4072 ». Licence CC BY-SA 3.0 : https://creativecommons.org/licenses/by-sa/3.0/. Image réduite pour le web.',
+  },
+  'photo-outil-herse': {
+    title: 'Photo : petite herse à dents sur roues — Slknight, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Small_tine_harrow_with_wheels.jpg',
+    note: 'Fichier « Small tine harrow with wheels ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-epierreuse': {
+    title: 'Photo : épierreuse Kivi-Pekka — Tommi Pitenius, CC0 1.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Kivi-Pekka-stone-picker.jpg',
+    note: 'Fichier « Kivi-Pekka-stone-picker ». Dédicace CC0 1.0 : https://creativecommons.org/publicdomain/zero/1.0/. Image réduite pour le web.',
+  },
+  'photo-outil-rouleau': {
+    title: 'Photo : rouleau Cambridge Väderstad Rollex — Antti Leppänen, CC BY 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:V%C3%A4derstad_Rollex_Cambridge_roller.jpg',
+    note: 'Fichier « Väderstad Rollex Cambridge roller ». Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-dechaumeur': {
+    title: 'Photo : déchaumeur à disques Amazone Catros XL 3003 — Sebleouf, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Sommet_de_l%27%C3%89levage_2019_-_D%C3%A9chaumeur_%C3%A0_disques_ind%C3%A9pendants_port%C3%A9_Amazone_Catros_XL_3003.jpg',
+    note: 'Fichier « Sommet de l’Élevage 2019 - Déchaumeur à disques indépendants porté Amazone Catros XL 3003 ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-rotative': {
+    title: 'Photo : herse rotative Kuhn HR 304 et semoir Premia 300 — werktuigendagen, CC BY-SA 2.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Kuhn_Premia300.jpg',
+    note: 'Fichier « Kuhn Premia300 ». Licence CC BY-SA 2.0 : https://creativecommons.org/licenses/by-sa/2.0/. Image réduite pour le web.',
+  },
+  'photo-outil-soc': {
+    title: 'Photo : soc et versoir — Amanda Slater, CC BY-SA 2.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Shiny_Ploughshare_and_Mouldboard.jpg',
+    note: 'Fichier « Shiny Ploughshare and Mouldboard ». Licence CC BY-SA 2.0 : https://creativecommons.org/licenses/by-sa/2.0/. Image réduite pour le web.',
+  },
+  'photo-outil-chisel': {
+    title: 'Photo : charrue-chisel — Gmihail, CC BY-SA 3.0 Serbia, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Chisel_plough.jpg',
+    note: 'Fichier « Chisel plough ». Licence CC BY-SA 3.0 Serbia : https://creativecommons.org/licenses/by-sa/3.0/rs/. Image réduite pour le web.',
+  },
+  'photo-outil-broyeur': {
+    title: 'Photo : broyeur de branches Bugnot BV N.45 — Sebleouf, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Sommet_de_l%27%C3%89levage_2019_-_Broyeur_de_branches_et_v%C3%A9g%C3%A9taux_Bugnot_BV_N.45.jpg',
+    note: 'Fichier « Sommet de l’Élevage 2019 - Broyeur de branches et végétaux Bugnot BV N.45 ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-gyrobroyeur': {
+    title: 'Photo : gyrobroyeur Teagle EKR/S — BulldozerD11, CC BY-SA 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Teagle_EKR-S_flail_mower_-_IMG_4608.jpg',
+    note: 'Fichier « Teagle EKR-S flail mower - IMG 4608 ». Licence CC BY-SA 3.0 : https://creativecommons.org/licenses/by-sa/3.0/. Image réduite pour le web.',
+  },
+  'photo-outil-tronconneuse': {
+    title: 'Photo : tronçonneuse Stihl MS 192 C — Santeri Viinamäki, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Stihl_MS_192C_chainsaw_20190326.jpg',
+    note: 'Fichier « Stihl MS 192C chainsaw 20190326 ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web.',
+  },
+  'photo-outil-charrue': {
+    title: 'Photo : charrue à versoirs Oliver à quatre corps — B137, CC0 1.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Oliver_four_bottom_moldboard_plow.jpg',
+    note: 'Fichier « Oliver four bottom moldboard plow ». Dédicace CC0 1.0 : https://creativecommons.org/publicdomain/zero/1.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-grelinette': {
+    title: 'Photo : grelinette à quatre dents — Girardin, CC BY-SA 3.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Fourche_4dents.jpg',
+    note: 'Fichier « Fourche 4dents ». Licence retenue parmi celles proposées : CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/. Image réencodée pour le web, sans recadrage ni redimensionnement.',
+  },
+  'photo-outil-rateau': {
+    title: 'Photo : râteau à sol — AlbertCahalan, domaine public, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:SoilRake.jpg',
+    note: 'Fichier « SoilRake ». Domaine public dédié par l’auteur (PD-self) : https://commons.wikimedia.org/wiki/Template:PD-self. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-tournevis': {
+    title: 'Photo : tournevis plat — R. Henrik Nilsson, CC BY 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:1970s_chrome_vanadium_steel_flathead_screwdriver_by_Geilo_Verktoy_Norway.jpg',
+    note: 'Fichier « 1970s chrome vanadium steel flathead screwdriver by Geilo Verktoy Norway ». Licence CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-beche': {
+    title: 'Photo : bêche IDEAL Gärtner Form — Tanja Münch / Idealspaten-Bredt GmbH & Co. KG, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:IDEAL-Spaten_G%C3%A4rtner_Form.jpg',
+    note: 'Fichier « IDEAL-Spaten Gärtner Form ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-scie-a-onglet': {
+    title: 'Photo : scie à onglet électrique — Ewen Roberts, modifiée par Luigi Chiesa, CC BY 2.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Mitre_saw_white.jpg',
+    note: 'Fichier « Mitre saw white ». Licence CC BY 2.0 : https://creativecommons.org/licenses/by/2.0/. Fond supprimé par Luigi Chiesa dans la version Commons ; réduction pour le web sans recadrage supplémentaire.',
+  },
+  'photo-outil-equerre': {
+    title: 'Photo : équerre de menuisier — Luke Milburn, CC BY 2.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Try_Square.jpg',
+    note: 'Fichier « Try Square ». Licence CC BY 2.0 : https://creativecommons.org/licenses/by/2.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-visseuse': {
+    title: 'Photo : visseuse-perceuse sans fil MacAllister — LoMit, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:MacAllister_cordless_screwdriver_01.jpg',
+    note: 'Fichier « MacAllister cordless screwdriver 01 ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image retouchée par l’auteur dans la version Commons, puis réduite pour le web sans recadrage.',
+  },
+  'photo-outil-griffe': {
+    title: 'Photo : griffe de jardin — sleepytpomcat (Jens Kraglund), domaine public, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Gartenhand.jpg',
+    note: 'Fichier « Gartenhand ». Domaine public dédié par l’auteur (PD-self) : https://commons.wikimedia.org/wiki/Template:PD-self. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-binette': {
+    title: 'Photo : binette — Izvora, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Hoe_2.jpg',
+    note: 'Fichier « Hoe 2 ». Licence retenue parmi celles proposées : CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-sarclette': {
+    title: 'Photo : sarcloir à trois griffes — Jeangagnon, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Sarcloir.jpg',
+    note: 'Fichier « Sarcloir ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-goutte-a-goutte': {
+    title: 'Photo : goutte-à-goutte — United States Department of Agriculture (USDA), domaine public, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Drip_irrigation.jpg',
+    note: 'Fichier « Drip irrigation ». Œuvre du gouvernement fédéral américain et Public Domain Mark 1.0 : https://creativecommons.org/publicdomain/mark/1.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-vanne-electrique': {
+    title: 'Photo : électrovannes d’arrosage — JPaul, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:%C3%89lectrovannes.jpg',
+    note: 'Fichier « Électrovannes ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réencodée pour le web, sans recadrage ni redimensionnement.',
+  },
+  'photo-outil-borne-irrigation': {
+    title: 'Photo : borne d’irrigation — François GOGLINS, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Puyloubier-FR-13-Font_Dauvene-bouche_irrigation-a1.jpg',
+    note: 'Fichier « Puyloubier-FR-13-Font Dauvene-bouche irrigation-a1 ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web, sans recadrage.',
+  },
+  'photo-outil-forage': {
+    title: 'Photo : machine de forage d’un puits d’eau — DatraxMada, CC BY-SA 4.0, Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Well_Drilling_Rig_in_Haiti.jpg',
+    note: 'Fichier « Well Drilling Rig in Haiti ». Licence CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/. Image réduite pour le web, sans recadrage.',
+  },
 };

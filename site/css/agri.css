@@ -95,6 +95,9 @@ h1 { margin-top: 10px; }
 }
 .entry-art svg { width: 100%; height: auto; display: block; }
 .entry-art img { width: 100%; height: auto; display: block; border-radius: 6px; }
+.tool-photo img { aspect-ratio: 4 / 3; object-fit: contain; }
+.tool-photo figcaption { font-size: 0.78rem; color: var(--ink-2); margin-top: 6px; line-height: 1.4; }
+.tool-photo figcaption .src { white-space: nowrap; }
 .entry-body { margin: 0; font-size: 0.95rem; }
 .entry-src { margin: 0; }
 .entry .note { margin: 0; }

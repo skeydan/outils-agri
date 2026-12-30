@@ -1,8 +1,9 @@
-// The glossary data: every entry must be complete (three terms, a drawing,
-// an explanation in both languages, at least one listed source), ids unique,
-// categories known, and the sources listed at the bottom all cited.
+// The glossary data: every entry must be complete (three terms, a credited
+// photo or a drawing, an explanation in both languages, at least one listed
+// source), ids unique, categories known, and all listed sources cited.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { ENTRIES, CATEGORIES, SOURCE_ORDER } from '../site/data/glossary.js';
 import { SOURCES } from '../site/data/sources.js';
 import { TOOL_DRAWINGS } from '../site/drawings/tools.js';
@@ -39,7 +40,10 @@ test('every entry has a source, and it is listed at the bottom', () => {
 });
 
 test('every listed source is cited by at least one entry', () => {
-  const cited = new Set(ENTRIES.flatMap((e) => e.sources));
+  const cited = new Set([
+    ...ENTRIES.flatMap((e) => e.sources),
+    ...ENTRIES.map((e) => e.photo?.credit).filter(Boolean),
+  ]);
   for (const id of SOURCE_ORDER) {
     assert.ok(SOURCES[id], `SOURCES.${id} is missing`);
     assert.ok(cited.has(id), `source ${id} is listed but never cited`);
@@ -58,12 +62,67 @@ test('ids are unique and categories known', () => {
   }
 });
 
-test('every entry has a hand-drawn SVG', () => {
+test('every entry has a credited photo or a hand-drawn SVG', () => {
   for (const e of ENTRIES) {
-    const svg = TOOL_DRAWINGS[e.drawing];
-    assert.equal(typeof svg, 'string', `${e.id}: no drawing for ${e.drawing}`);
-    assert.match(svg, /^<svg[\s>]/, `${e.id}: drawing is not an SVG`);
+    assert.ok(!e.photo || !e.drawing, `${e.id}: use either a photo or a drawing, not both`);
+    if (e.photo) {
+      assert.ok(e.photo.file?.trim(), `${e.id}: no photo file`);
+      assert.ok(e.photo.credit, `${e.id}: no photo credit`);
+      const credit = SOURCES[e.photo.credit];
+      assert.ok(credit, `${e.id}: unknown credit source ${e.photo.credit}`);
+      assert.ok(listed.has(e.photo.credit), `${e.id}: credit missing from SOURCE_ORDER`);
+      assert.match(credit.title, /^Photo :.*Wikimedia Commons$/, `${e.id}: incomplete photo title`);
+      assert.match(credit.url, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, `${e.id}: credit is not a Commons file page`);
+      assert.match(credit.note, /https:\/\/\S+/, `${e.id}: no license URL`);
+      assert.match(credit.note, /(?:réduite|réencodée|réduction) pour le web/i, `${e.id}: no modification note`);
+      for (const code of ['fr', 'en']) assert.ok(e.photo.cap?.[code]?.trim(), `${e.id}: cap.${code}`);
+      const path = new URL(`../site/img/outils/${e.photo.file}`, import.meta.url);
+      assert.ok(existsSync(path), `${e.id}: missing image file ${e.photo.file}`);
+    } else {
+      const svg = TOOL_DRAWINGS[e.drawing];
+      assert.equal(typeof svg, 'string', `${e.id}: no drawing for ${e.drawing}`);
+      assert.match(svg, /^<svg[\s>]/, `${e.id}: drawing is not an SVG`);
+    }
   }
+});
+
+test('photo coverage is explicit and no unused tool SVG remains', () => {
+  const photoIds = ENTRIES.filter((e) => e.photo).map((e) => e.id).sort();
+  assert.deepEqual(photoIds, [
+    'beche',
+    'binette',
+    'borne-irrigation',
+    'broyeur',
+    'charrue',
+    'chisel',
+    'dechaumeur',
+    'decompacteur',
+    'epierreuse',
+    'equerre',
+    'forage',
+    'goutte-a-goutte-outil',
+    'grelinette',
+    'griffe',
+    'gyrobroyeur',
+    'herse',
+    'rateau',
+    'rotative',
+    'rotavator',
+    'rouleau',
+    'sarclette',
+    'scie-a-onglet',
+    'soc',
+    'sous-soleuse',
+    'tournevis',
+    'tronconneuse',
+    'vanne-electrique',
+    'visseuse',
+  ]);
+  const fallbackIds = ENTRIES.filter((e) => !e.photo).map((e) => e.id).sort();
+  assert.deepEqual(fallbackIds, ['fissurateur', 'nappe-phreatique']);
+  const usedKeys = ENTRIES.filter((e) => !e.photo).map((e) => e.drawing).sort();
+  assert.deepEqual(Object.keys(TOOL_DRAWINGS).sort(), usedKeys);
+  assert.deepEqual(usedKeys, ['fissurateur', 'nappe']);
 });
 
 test('the four categories have the expected entries, one category per entry', () => {
